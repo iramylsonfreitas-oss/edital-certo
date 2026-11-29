@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-11-29T01:52:11.163Z",
+  "atualizadoEm": "2026-11-29T11:31:14.442Z",
   "status": "ok",
-  "mensagem": "Coleta concluída: 0 novas, 2141 mantidas (2141 no total), 0 removidas por prazo encerrado e 4754 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "mensagem": "Coleta concluída: 1 novas, 2141 mantidas (2142 no total), 0 removidas por prazo encerrado e 4506 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
-    "dataInicial": "20261125",
-    "dataFinal": "20261128",
+    "dataInicial": "20261126",
+    "dataFinal": "20261129",
     "tamanhoPagina": 50,
     "modalidades": [
       4,
@@ -14,9 +14,9 @@
       8
     ],
     "paginasPorModalidade": {
-      "4": 16,
-      "6": 100,
-      "8": 180
+      "4": 11,
+      "6": 67,
+      "8": 119
     },
     "tentativasPorChamada": 3,
     "timeoutSegundos": 30,
@@ -27,16 +27,16 @@
     "paginasPendentesExpiradas": 0,
     "paginasPendentesRetentativa": [],
     "contagens": {
-      "novas": 0,
+      "novas": 1,
       "mantidas": 2141,
       "removidasPorPrazoEncerrado": 0,
-      "ignoradasPeloFiltro": 4754,
-      "totalFinal": 2141,
+      "ignoradasPeloFiltro": 4506,
+      "totalFinal": 2142,
       "paginasPendentesRetentativa": 0,
       "paginasPendentesExpiradas": 0
     }
   },
-  "total": 2141,
+  "total": 2142,
   "registros": [
     {
       "valorTotalHomologado": null,
@@ -105277,6 +105277,59 @@
       "unidadeSubRogada": null,
       "usuarioNome": "Compras.gov.br",
       "valorTotalEstimado": 0,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "anoCompra": 2026,
+      "dataAberturaProposta": "2026-11-28T23:10:00",
+      "dataAtualizacao": "2026-11-28T23:09:38",
+      "dataAtualizacaoGlobal": "2026-11-28T23:09:39",
+      "dataEncerramentoProposta": "2026-12-10T10:00:00",
+      "dataInclusao": "2026-11-28T23:09:38",
+      "dataPublicacaoPncp": "2026-11-28T23:09:38",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [],
+      "informacaoComplementar": null,
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": null,
+      "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]jPghPv7OijrdpS0sxgrY1WMCX3A/ApLDh9Cy4aZVCWa8ZQKTNxolGdzj6QpCysUTmpXbE1J5/s4xV1ggS5dQ0xYdLM_V6m2QUM3eWGbOhDc=",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "modoDisputaId": 1,
+      "modoDisputaNome": "Aberto",
+      "numeroCompra": "10/2026.1",
+      "numeroControlePNCP": "12247755000174-1-000024/2026",
+      "objetoCompra": "Registro de preços para futura e eventual aquisição de equipamentos de informática.",
+      "orgaoEntidade": {
+        "cnpj": "12247755000174",
+        "esferaId": "M",
+        "poderId": "N",
+        "razaoSocial": "MUNICIPIO DE JACUIPE"
+      },
+      "orgaoSubRogado": null,
+      "processo": "33/2026",
+      "sequencialCompra": 24,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": true,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "unidadeOrgao": {
+        "codigoIbge": "2703502",
+        "codigoUnidade": "1",
+        "municipioNome": "Jacuípe",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE JACUIPE",
+        "ufNome": "Alagoas",
+        "ufSigla": "AL"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Bolsa Nacional De Compras - BNC",
+      "valorTotalEstimado": 138580.48,
       "valorTotalHomologado": null
     },
     {
