@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-11-29T11:31:14.442Z",
+  "atualizadoEm": "2026-11-29T19:56:51.644Z",
   "status": "ok",
-  "mensagem": "Coleta concluída: 1 novas, 2141 mantidas (2142 no total), 0 removidas por prazo encerrado e 4506 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "mensagem": "Coleta concluída: 1 novas, 2142 mantidas (2143 no total), 0 removidas por prazo encerrado e 2663 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
@@ -15,7 +15,7 @@
     ],
     "paginasPorModalidade": {
       "4": 11,
-      "6": 67,
+      "6": 68,
       "8": 119
     },
     "tentativasPorChamada": 3,
@@ -28,15 +28,15 @@
     "paginasPendentesRetentativa": [],
     "contagens": {
       "novas": 1,
-      "mantidas": 2141,
+      "mantidas": 2142,
       "removidasPorPrazoEncerrado": 0,
-      "ignoradasPeloFiltro": 4506,
-      "totalFinal": 2142,
+      "ignoradasPeloFiltro": 2663,
+      "totalFinal": 2143,
       "paginasPendentesRetentativa": 0,
       "paginasPendentesExpiradas": 0
     }
   },
-  "total": 2142,
+  "total": 2143,
   "registros": [
     {
       "valorTotalHomologado": null,
@@ -72338,6 +72338,59 @@
       "unidadeSubRogada": null,
       "usuarioNome": "Compras.gov.br",
       "valorTotalEstimado": 17024.72,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 19,
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II"
+      },
+      "anoCompra": 2026,
+      "dataAberturaProposta": "2026-11-30T08:00:00",
+      "dataAtualizacao": "2026-11-29T12:35:51",
+      "dataAtualizacaoGlobal": "2026-11-29T12:36:01",
+      "dataEncerramentoProposta": "2026-12-03T08:00:00",
+      "dataInclusao": "2026-11-29T12:35:51",
+      "dataPublicacaoPncp": "2026-11-29T12:35:51",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [],
+      "informacaoComplementar": null,
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": null,
+      "linkSistemaOrigem": "https://licitamaisbrasil.com.br/detalhes-do-edital/3X1ZluQejDgEd0_n",
+      "modalidadeId": 8,
+      "modalidadeNome": "Dispensa",
+      "modoDisputaId": 4,
+      "modoDisputaNome": "Dispensa Com Disputa",
+      "numeroCompra": "004/2026-PMSH",
+      "numeroControlePNCP": "06226583000150-1-000089/2026",
+      "objetoCompra": "Contratação de empresa especializada no fornecimento de licença de uso de sistema informatizado de controle e gestão de frequência dos servidores públicos municipais, com reconhecimento facial e geolocalização, incluindo implantação, suporte técnico e atualização, visando atender às necessidades do Município de Santa Helena/MA.",
+      "orgaoEntidade": {
+        "cnpj": "06226583000150",
+        "esferaId": "M",
+        "poderId": "N",
+        "razaoSocial": "MUNICIPIO DE SANTA HELENA"
+      },
+      "orgaoSubRogado": null,
+      "processo": "897",
+      "sequencialCompra": 89,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 2,
+      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+      "unidadeOrgao": {
+        "codigoIbge": "2109809",
+        "codigoUnidade": "2",
+        "municipioNome": "Santa Helena",
+        "nomeUnidade": "Secretaria Municipal de Administração e Finanças",
+        "ufNome": "Maranhão",
+        "ufSigla": "MA"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Licita + Brasil",
+      "valorTotalEstimado": 65353.32,
       "valorTotalHomologado": null
     },
     {
