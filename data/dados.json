@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-12-04T22:19:32.215Z",
-  "status": "ok",
-  "mensagem": "Coleta concluída: 5 novas, 1894 mantidas (1899 no total), 20 removidas por prazo encerrado e 5020 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "atualizadoEm": "2026-12-05T06:06:02.737Z",
+  "status": "parcial",
+  "mensagem": "Coleta parcial: 4 novas, 1899 mantidas (1903 no total), 0 removidas por prazo encerrado e 4274 ignoradas pelo filtro de TI. 77 página(s) foram registradas para nova tentativa na próxima execução. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
-    "dataInicial": "20261201",
-    "dataFinal": "20261204",
+    "dataInicial": "20261202",
+    "dataFinal": "20261205",
     "tamanhoPagina": 50,
     "modalidades": [
       4,
@@ -14,9 +14,9 @@
       8
     ],
     "paginasPorModalidade": {
-      "4": 18,
-      "6": 103,
-      "8": 193
+      "4": 13,
+      "6": 73,
+      "8": 139
     },
     "tentativasPorChamada": 3,
     "timeoutSegundos": 30,
@@ -25,18 +25,635 @@
     "validadePaginasPendentesHoras": 24,
     "maximoRetentativasPendentes": 3,
     "paginasPendentesExpiradas": 0,
-    "paginasPendentesRetentativa": [],
+    "paginasPendentesRetentativa": [
+      {
+        "modalidadeId": 8,
+        "pagina": 63,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:00:21.978Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 64,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:00:42.765Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 65,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 66,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 67,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 68,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 69,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 70,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 71,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 72,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 73,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 74,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 75,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 76,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 77,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 78,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 79,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 80,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 81,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 82,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 83,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 84,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 85,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 86,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 87,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 88,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 89,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 90,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 91,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 92,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 93,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 94,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 95,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 96,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 97,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 98,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 99,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 100,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 101,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 102,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 103,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 104,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 105,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 106,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 107,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 108,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 109,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 110,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 111,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 112,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 113,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 114,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 115,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 116,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 117,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 118,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 119,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 120,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 121,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 122,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 123,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 124,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 125,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 126,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 127,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 128,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 129,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 130,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 131,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 132,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 133,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 134,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 135,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 136,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 137,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 138,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 139,
+        "dataInicial": "20261202",
+        "dataFinal": "20261205",
+        "criadaEm": "2026-12-05T07:01:03.552Z",
+        "tentativasRetentativa": 0
+      }
+    ],
     "contagens": {
-      "novas": 5,
-      "mantidas": 1894,
-      "removidasPorPrazoEncerrado": 20,
-      "ignoradasPeloFiltro": 5020,
-      "totalFinal": 1899,
-      "paginasPendentesRetentativa": 0,
+      "novas": 4,
+      "mantidas": 1899,
+      "removidasPorPrazoEncerrado": 0,
+      "ignoradasPeloFiltro": 4274,
+      "totalFinal": 1903,
+      "paginasPendentesRetentativa": 77,
       "paginasPendentesExpiradas": 0
     }
   },
-  "total": 1899,
+  "total": 1903,
   "registros": [
     {
       "amparoLegal": {
@@ -86721,7 +87338,7 @@
       "anoCompra": 2026,
       "dataAberturaProposta": "2026-12-03T17:00:00",
       "dataAtualizacao": "2026-12-03T11:47:00",
-      "dataAtualizacaoGlobal": "2026-12-03T11:48:27",
+      "dataAtualizacaoGlobal": "2026-12-04T10:30:02",
       "dataEncerramentoProposta": "2026-12-16T07:30:00",
       "dataInclusao": "2026-12-03T11:47:00",
       "dataPublicacaoPncp": "2026-12-03T11:47:00",
@@ -99894,6 +100511,59 @@
         "nome": "Lei 14.133/2021, Art. 28, I"
       },
       "anoCompra": 2026,
+      "dataAberturaProposta": "2026-12-04T10:08:02",
+      "dataAtualizacao": "2026-12-04T10:09:23",
+      "dataAtualizacaoGlobal": "2026-12-04T10:09:23",
+      "dataEncerramentoProposta": "2026-12-18T09:00:00",
+      "dataInclusao": "2026-12-04T10:08:33",
+      "dataPublicacaoPncp": "2026-12-04T10:08:33",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [],
+      "informacaoComplementar": "",
+      "justificativaPresencial": "",
+      "linkProcessoEletronico": null,
+      "linkSistemaOrigem": "https://licitanet.com.br/sessao/210256",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "modoDisputaId": 1,
+      "modoDisputaNome": "Aberto",
+      "numeroCompra": "085",
+      "numeroControlePNCP": "03788239000166-1-000286/2026",
+      "objetoCompra": "[LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO – LICENÇA DE USO DE SOFTWARE DE GESTÃO DE PROCESSOS DIGITAIS",
+      "orgaoEntidade": {
+        "cnpj": "03788239000166",
+        "esferaId": "M",
+        "poderId": "N",
+        "razaoSocial": "MUNICIPIO DE TANGARA DA SERRA"
+      },
+      "orgaoSubRogado": null,
+      "processo": "0011435",
+      "sequencialCompra": 286,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "unidadeOrgao": {
+        "codigoIbge": "5107958",
+        "codigoUnidade": "2406",
+        "municipioNome": "Tangará da Serra",
+        "nomeUnidade": "MUNICIPIO DE TANGARÁ DA SERRA/MT",
+        "ufNome": "Mato Grosso",
+        "ufSigla": "MT"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Licitanet Licitações Eletrônicas LTDA",
+      "valorTotalEstimado": 646980.8,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "anoCompra": 2026,
       "dataAberturaProposta": "2026-12-02T13:57:15",
       "dataAtualizacao": "2026-12-02T13:57:21",
       "dataAtualizacaoGlobal": "2026-12-02T13:57:25",
@@ -101580,6 +102250,59 @@
       "unidadeSubRogada": null,
       "usuarioNome": "Compras.gov.br",
       "valorTotalEstimado": 32946.24,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "anoCompra": 2026,
+      "dataAberturaProposta": "2026-12-04T17:30:00",
+      "dataAtualizacao": "2026-12-04T10:25:53",
+      "dataAtualizacaoGlobal": "2026-12-04T10:26:08",
+      "dataEncerramentoProposta": "2026-12-21T08:00:00",
+      "dataInclusao": "2026-12-04T10:25:53",
+      "dataPublicacaoPncp": "2026-12-04T10:25:53",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [],
+      "informacaoComplementar": null,
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": null,
+      "linkSistemaOrigem": null,
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "modoDisputaId": 1,
+      "modoDisputaNome": "Aberto",
+      "numeroCompra": "7",
+      "numeroControlePNCP": "00879976000186-1-000034/2026",
+      "objetoCompra": "Fornecimento de solução tecnológica integrada para gestão pública, incluindo sistemas nativos de plataforma web, operacionalizados em ambiente de nuvem (Internet), com acesso remoto via navegador web, garantindo a centralização e eficiência das operações administrativas, contemplando no mínimo: instalação, configuração, parametrização, customização, implantação, conversão, migração de dados, treinamento, capacitação e serviços de manutenção mensal para alterações corretivas, legais e evolutivas, bem como, atendimento e suporte técnico remoto",
+      "orgaoEntidade": {
+        "cnpj": "00879976000186",
+        "esferaId": "M",
+        "poderId": "E",
+        "razaoSocial": "CONSÓRCIO INTERMUNICIPAL DE SAÚDE IGUAÇU - CISI PR"
+      },
+      "orgaoSubRogado": null,
+      "processo": "47/2026",
+      "sequencialCompra": 34,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "unidadeOrgao": {
+        "codigoIbge": "4115804",
+        "codigoUnidade": "00879976000186",
+        "municipioNome": "Medianeira",
+        "nomeUnidade": "UNIDADE ADMINISTRATIVA",
+        "ufNome": "Paraná",
+        "ufSigla": "PR"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Elotech Gestão Pública Ltda",
+      "valorTotalEstimado": 147699.92,
       "valorTotalHomologado": null
     },
     {
@@ -104479,6 +105202,59 @@
         "nome": "Lei 14.133/2021, Art. 28, I"
       },
       "anoCompra": 2026,
+      "dataAberturaProposta": "2026-12-04T15:00:00",
+      "dataAtualizacao": "2026-12-04T10:33:31",
+      "dataAtualizacaoGlobal": "2026-12-04T10:33:39",
+      "dataEncerramentoProposta": "2026-12-23T08:30:00",
+      "dataInclusao": "2026-12-04T10:33:31",
+      "dataPublicacaoPncp": "2026-12-04T10:33:31",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [],
+      "informacaoComplementar": "",
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": null,
+      "linkSistemaOrigem": "",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "modoDisputaId": 1,
+      "modoDisputaNome": "Aberto",
+      "numeroCompra": "00011926",
+      "numeroControlePNCP": "20356747000194-1-000083/2026",
+      "objetoCompra": "CONTRATACAO DE EMPRESA ESPECIALIZADA PARA A PRESTACAO DE SERVICOS TECNICOS CONTINUADOS DE TECNOLOGIA DA INFORMACAO, COMPREENDENDO A CESSAO TEMPORARIA DO DIREITO DE USO, MEDIANTE LICENCIAMENTO POR DISPONIBILIDADE E UTILIZACAO, DE SOLUCAO INTEGRADA DE GESTAO PIBLICA MUNICIPAL, DESTINADA AO GERENCIAMENTO DAS AREAS ADMINISTRATIVA, FINANCEIRA E PATRIMONIAL.",
+      "orgaoEntidade": {
+        "cnpj": "20356747000194",
+        "esferaId": "M",
+        "poderId": "N",
+        "razaoSocial": "MUNICIPIO DE ENTRE RIOS DE MINAS"
+      },
+      "orgaoSubRogado": null,
+      "processo": "00011926",
+      "sequencialCompra": 83,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "unidadeOrgao": {
+        "codigoIbge": "3123908",
+        "codigoUnidade": "01001",
+        "municipioNome": "Entre Rios de Minas",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE ENTRE RIOS DE MINAS",
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "SH3 Informática Ltda.",
+      "valorTotalEstimado": 315443.02,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "anoCompra": 2026,
       "dataAberturaProposta": "2026-12-03T09:09:10",
       "dataAtualizacao": "2026-12-03T14:19:21",
       "dataAtualizacaoGlobal": "2026-12-03T14:19:21",
@@ -104636,6 +105412,59 @@
       "unidadeSubRogada": null,
       "usuarioNome": "Portal de Compras do Estado de Minas Gerais",
       "valorTotalEstimado": 875843.25,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "anoCompra": 2026,
+      "dataAberturaProposta": "2026-12-09T00:00:00",
+      "dataAtualizacao": "2026-12-04T09:56:29",
+      "dataAtualizacaoGlobal": "2026-12-04T09:56:29",
+      "dataEncerramentoProposta": "2026-12-23T09:00:00",
+      "dataInclusao": "2026-12-04T09:56:29",
+      "dataPublicacaoPncp": "2026-12-04T09:56:29",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [],
+      "informacaoComplementar": null,
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": null,
+      "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]YF6GT2SR_F9IRSUV3diM3fshpz74ZHDA045n/Ln9MH8DxTnbLSYy8FUO6PRhPAlm8Jz8tIS8GTZae4Cfz3MUKvCcL3ydUtZRrtaBEDwlrcI=",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "modoDisputaId": 1,
+      "modoDisputaNome": "Aberto",
+      "numeroCompra": "20",
+      "numeroControlePNCP": "11361896000150-1-000029/2026",
+      "objetoCompra": "AQUISIÇÃO  E RECARGA DE MATERIAIS E SUPRIMENTOS DE INFORMÁTICA (TONER E CARTUCHO DE TINTA), PARA SUPRIMENTO DAS NECESSIDADES E MANUTENÇÃO DAS ATIVIDADES ADMINISTRATIVAS E ROTINEIRAS DA PREFEITURA MUNICIPAL E SEUS DEPARTAMENTOS ADMINISTRATIVOS, CONFORME TERMO DE REFERÊNCIA.",
+      "orgaoEntidade": {
+        "cnpj": "11361896000150",
+        "esferaId": "M",
+        "poderId": "N",
+        "razaoSocial": "MUNICIPIO DE SAO VICENTE FERRER"
+      },
+      "orgaoSubRogado": null,
+      "processo": "69/2026",
+      "sequencialCompra": 29,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "unidadeOrgao": {
+        "codigoIbge": "2613800",
+        "codigoUnidade": "1",
+        "municipioNome": "São Vicente Férrer",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE SÃO VICENTE FÉRRER",
+        "ufNome": "Pernambuco",
+        "ufSigla": "PE"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Bolsa Nacional De Compras - BNC",
+      "valorTotalEstimado": 141860.05,
       "valorTotalHomologado": null
     },
     {
