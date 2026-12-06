@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-06T05:53:35.426Z",
+  "atualizadoEm": "2026-12-06T15:16:47.594Z",
   "status": "parcial",
-  "mensagem": "Coleta parcial: 0 novas, 1997 mantidas (1997 no total), 0 removidas por prazo encerrado e 3651 ignoradas pelo filtro de TI. 66 página(s) foram registradas para nova tentativa na próxima execução. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "mensagem": "Coleta parcial: 2 novas, 1997 mantidas (1999 no total), 0 removidas por prazo encerrado e 3439 ignoradas pelo filtro de TI. 1 página(s) foram registradas para nova tentativa na próxima execução. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
@@ -27,545 +27,25 @@
     "paginasPendentesExpiradas": 0,
     "paginasPendentesRetentativa": [
       {
-        "modalidadeId": 4,
-        "pagina": 10,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T06:01:00.055Z",
-        "tentativasRetentativa": 0
-      },
-      {
         "modalidadeId": 6,
-        "pagina": 49,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T06:32:00.418Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 48,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:14.954Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 49,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:36.124Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 50,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 51,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 52,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 53,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 54,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 55,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 56,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 57,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 58,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 59,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 60,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 61,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 62,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
         "pagina": 63,
         "dataInicial": "20261203",
         "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 64,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 65,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 66,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 67,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 68,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 69,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 70,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 71,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 72,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 73,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 74,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 75,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 76,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 77,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 78,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 79,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 80,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 81,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 82,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 83,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 84,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 85,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 86,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 87,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 88,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 89,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 90,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 91,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 92,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 93,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 94,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 95,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 96,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 97,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 98,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 99,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 100,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 101,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 102,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 103,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 104,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 105,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 106,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 107,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 108,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 109,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 110,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 111,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T07:00:57.352Z",
+        "criadaEm": "2026-12-06T16:03:12.103Z",
         "tentativasRetentativa": 0
       }
     ],
     "contagens": {
-      "novas": 0,
+      "novas": 2,
       "mantidas": 1997,
       "removidasPorPrazoEncerrado": 0,
-      "ignoradasPeloFiltro": 3651,
-      "totalFinal": 1997,
-      "paginasPendentesRetentativa": 66,
+      "ignoradasPeloFiltro": 3439,
+      "totalFinal": 1999,
+      "paginasPendentesRetentativa": 1,
       "paginasPendentesExpiradas": 0
     }
   },
-  "total": 1997,
+  "total": 1999,
   "registros": [
     {
       "numeroControlePNCP": "37344413000101-1-000011/2026",
@@ -61442,6 +60922,66 @@
         "nome": "Lei 14.133/2021, Art. 75, II"
       },
       "anoCompra": 2026,
+      "dataAberturaProposta": "2026-11-26T08:00:00",
+      "dataAtualizacao": "2026-12-05T21:04:43",
+      "dataAtualizacaoGlobal": "2026-12-05T21:04:43",
+      "dataEncerramentoProposta": "2026-12-09T23:59:00",
+      "dataInclusao": "2026-12-05T21:04:43",
+      "dataPublicacaoPncp": "2026-12-05T21:04:43",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [
+        {
+          "codigo": 2,
+          "nome": "Municipal",
+          "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-05T21:04:43"
+        }
+      ],
+      "informacaoComplementar": "",
+      "justificativaPresencial": "",
+      "linkProcessoEletronico": null,
+      "linkSistemaOrigem": "",
+      "modalidadeId": 8,
+      "modalidadeNome": "Dispensa",
+      "modoDisputaId": 4,
+      "modoDisputaNome": "Dispensa Com Disputa",
+      "numeroCompra": "46",
+      "numeroControlePNCP": "01598123000139-1-000019/2026",
+      "objetoCompra": "A solução compreende o licenciamento de software de controle de ponto 100% em nuvem (Software as a Service - SaaS) com capacidade para até 80 (oitenta) servidores ativos, o fornecimento de 2 (dois) equipamentos de identificação biométrica facial em regime de comodato (novos e de primeiro uso), além da prestação de serviços de implantação, parametrização e assistência técnica presencial (in loco).",
+      "orgaoEntidade": {
+        "cnpj": "01598123000139",
+        "esferaId": "M",
+        "poderId": "L",
+        "razaoSocial": "CAMARA MUNICIPAL DE REGISTRO"
+      },
+      "orgaoSubRogado": null,
+      "processo": "64/2026",
+      "sequencialCompra": 19,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 2,
+      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+      "unidadeOrgao": {
+        "codigoIbge": "3542602",
+        "codigoUnidade": "1.2026",
+        "municipioNome": "Registro",
+        "nomeUnidade": "CÂMARA MUNICIPAL DE REGISTRO",
+        "ufNome": "São Paulo",
+        "ufSigla": "SP"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "GCASPP CONSULTORIA CONTABIL E SISTEMAS LTDA",
+      "valorTotalEstimado": 16765.8,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 19,
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II"
+      },
+      "anoCompra": 2026,
       "dataAberturaProposta": "2026-12-04T15:00:00",
       "dataAtualizacao": "2026-12-03T15:57:46",
       "dataAtualizacaoGlobal": "2026-12-03T15:57:46",
@@ -102190,6 +101730,59 @@
       "unidadeSubRogada": null,
       "usuarioNome": "BLL Compras",
       "valorTotalEstimado": 2288278.48,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "anoCompra": 2026,
+      "dataAberturaProposta": "2026-12-18T08:00:00",
+      "dataAtualizacao": "2026-12-06T09:41:53",
+      "dataAtualizacaoGlobal": "2026-12-06T09:43:07",
+      "dataEncerramentoProposta": "2026-12-18T08:30:00",
+      "dataInclusao": "2026-12-06T09:41:53",
+      "dataPublicacaoPncp": "2026-12-06T09:41:53",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [],
+      "informacaoComplementar": "",
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": null,
+      "linkSistemaOrigem": null,
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "modoDisputaId": 3,
+      "modoDisputaNome": "Aberto-Fechado",
+      "numeroCompra": "8",
+      "numeroControlePNCP": "37584276000174-1-000014/2026",
+      "objetoCompra": "Registro de preços para futura e eventual aquisição de equipamentos de informática e afins, destinados às gestões municipais, inclusive às redes públicas municipais de ensino dos municípios usuários da Ata de Registro de Preços do CIEDEPAR, conforme as especificações, os quantitativos e as condições estabelecidas no Termo de Referência e em seus anexos.",
+      "orgaoEntidade": {
+        "cnpj": "37584276000174",
+        "esferaId": "N",
+        "poderId": "E",
+        "razaoSocial": "CIEDEPAR - CONSORCIO INTERMUNICIPAL DE EDUCACAO E ENSINO DO PARANA"
+      },
+      "orgaoSubRogado": null,
+      "processo": "11",
+      "sequencialCompra": 14,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": true,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "unidadeOrgao": {
+        "codigoIbge": "4106902",
+        "codigoUnidade": "37584276000174",
+        "municipioNome": "Curitiba",
+        "nomeUnidade": "Unidade administrativa",
+        "ufNome": "Paraná",
+        "ufSigla": "PR"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Elotech Gestão Pública Ltda",
+      "valorTotalEstimado": 22097996,
       "valorTotalHomologado": null
     },
     {
