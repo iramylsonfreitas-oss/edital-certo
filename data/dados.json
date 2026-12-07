@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-12-06T23:55:54.410Z",
-  "status": "ok",
-  "mensagem": "Coleta concluída: 1 novas, 1999 mantidas (2000 no total), 0 removidas por prazo encerrado e 2235 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "atualizadoEm": "2026-12-07T06:36:29.931Z",
+  "status": "parcial",
+  "mensagem": "Coleta parcial: 0 novas, 2000 mantidas (2000 no total), 0 removidas por prazo encerrado e 2136 ignoradas pelo filtro de TI. 5 página(s) foram registradas para nova tentativa na próxima execução. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
-    "dataInicial": "20261203",
-    "dataFinal": "20261206",
+    "dataInicial": "20261204",
+    "dataFinal": "20261207",
     "tamanhoPagina": 50,
     "modalidades": [
       4,
@@ -14,9 +14,9 @@
       8
     ],
     "paginasPorModalidade": {
-      "4": 11,
-      "6": 65,
-      "8": 111
+      "4": 6,
+      "6": 33,
+      "8": 52
     },
     "tentativasPorChamada": 3,
     "timeoutSegundos": 30,
@@ -25,14 +25,55 @@
     "validadePaginasPendentesHoras": 24,
     "maximoRetentativasPendentes": 3,
     "paginasPendentesExpiradas": 0,
-    "paginasPendentesRetentativa": [],
+    "paginasPendentesRetentativa": [
+      {
+        "modalidadeId": 8,
+        "pagina": 48,
+        "dataInicial": "20261204",
+        "dataFinal": "20261207",
+        "criadaEm": "2026-12-07T07:00:19.861Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 49,
+        "dataInicial": "20261204",
+        "dataFinal": "20261207",
+        "criadaEm": "2026-12-07T07:00:41.015Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 50,
+        "dataInicial": "20261204",
+        "dataFinal": "20261207",
+        "criadaEm": "2026-12-07T07:01:02.239Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 51,
+        "dataInicial": "20261204",
+        "dataFinal": "20261207",
+        "criadaEm": "2026-12-07T07:01:02.239Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 52,
+        "dataInicial": "20261204",
+        "dataFinal": "20261207",
+        "criadaEm": "2026-12-07T07:01:02.239Z",
+        "tentativasRetentativa": 0
+      }
+    ],
     "contagens": {
-      "novas": 1,
-      "mantidas": 1999,
+      "novas": 0,
+      "mantidas": 2000,
       "removidasPorPrazoEncerrado": 0,
-      "ignoradasPeloFiltro": 2235,
+      "ignoradasPeloFiltro": 2136,
       "totalFinal": 2000,
-      "paginasPendentesRetentativa": 0,
+      "paginasPendentesRetentativa": 5,
       "paginasPendentesExpiradas": 0
     }
   },
