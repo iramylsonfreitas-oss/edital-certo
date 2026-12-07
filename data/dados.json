@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-06T15:16:47.594Z",
-  "status": "parcial",
-  "mensagem": "Coleta parcial: 2 novas, 1997 mantidas (1999 no total), 0 removidas por prazo encerrado e 3439 ignoradas pelo filtro de TI. 1 página(s) foram registradas para nova tentativa na próxima execução. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "atualizadoEm": "2026-12-06T23:55:54.410Z",
+  "status": "ok",
+  "mensagem": "Coleta concluída: 1 novas, 1999 mantidas (2000 no total), 0 removidas por prazo encerrado e 2235 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
@@ -25,27 +25,18 @@
     "validadePaginasPendentesHoras": 24,
     "maximoRetentativasPendentes": 3,
     "paginasPendentesExpiradas": 0,
-    "paginasPendentesRetentativa": [
-      {
-        "modalidadeId": 6,
-        "pagina": 63,
-        "dataInicial": "20261203",
-        "dataFinal": "20261206",
-        "criadaEm": "2026-12-06T16:03:12.103Z",
-        "tentativasRetentativa": 0
-      }
-    ],
+    "paginasPendentesRetentativa": [],
     "contagens": {
-      "novas": 2,
-      "mantidas": 1997,
+      "novas": 1,
+      "mantidas": 1999,
       "removidasPorPrazoEncerrado": 0,
-      "ignoradasPeloFiltro": 3439,
-      "totalFinal": 1999,
-      "paginasPendentesRetentativa": 1,
+      "ignoradasPeloFiltro": 2235,
+      "totalFinal": 2000,
+      "paginasPendentesRetentativa": 0,
       "paginasPendentesExpiradas": 0
     }
   },
-  "total": 1999,
+  "total": 2000,
   "registros": [
     {
       "numeroControlePNCP": "37344413000101-1-000011/2026",
@@ -106685,6 +106676,59 @@
       "unidadeSubRogada": null,
       "usuarioNome": "Licitanet Licitações Eletrônicas LTDA",
       "valorTotalEstimado": 30,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "anoCompra": 2026,
+      "dataAberturaProposta": "2026-12-06T17:29:55",
+      "dataAtualizacao": "2026-12-06T17:30:00",
+      "dataAtualizacaoGlobal": "2026-12-06T17:30:00",
+      "dataEncerramentoProposta": "2026-12-21T09:00:00",
+      "dataInclusao": "2026-12-06T17:30:00",
+      "dataPublicacaoPncp": "2026-12-06T17:30:00",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [],
+      "informacaoComplementar": "",
+      "justificativaPresencial": "",
+      "linkProcessoEletronico": null,
+      "linkSistemaOrigem": "https://licitanet.com.br/sessao/210409",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "modoDisputaId": 3,
+      "modoDisputaNome": "Aberto-Fechado",
+      "numeroCompra": "014",
+      "numeroControlePNCP": "07598592000134-1-000056/2026",
+      "objetoCompra": "[LICITANET] - Contratação de Solução Integrada de Gestão em Saúde, incluindo softwares, locação e manutenção de equipamentos, hospedagem em nuvem, suporte técnico e capacitação, para atender às necessidades da Secretaria de Saúde do município de Frecheirinha/Ce.",
+      "orgaoEntidade": {
+        "cnpj": "07598592000134",
+        "esferaId": "M",
+        "poderId": "N",
+        "razaoSocial": "MUNICIPIO DE FRECHEIRINHA"
+      },
+      "orgaoSubRogado": null,
+      "processo": "PE014/2026",
+      "sequencialCompra": 56,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "unidadeOrgao": {
+        "codigoIbge": "2304509",
+        "codigoUnidade": "3068",
+        "municipioNome": "Frecheirinha",
+        "nomeUnidade": "MUNICIPIO DE FRECHEIRINHA - CE ",
+        "ufNome": "Ceará",
+        "ufSigla": "CE"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Licitanet Licitações Eletrônicas LTDA",
+      "valorTotalEstimado": 0,
       "valorTotalHomologado": null
     },
     {
