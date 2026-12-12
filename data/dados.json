@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-12-12T02:09:44.402Z",
+  "atualizadoEm": "2026-12-12T17:44:40.049Z",
   "status": "ok",
-  "mensagem": "Coleta concluída: 107 novas, 1718 mantidas (1825 no total), 125 removidas por prazo encerrado e 5365 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "mensagem": "Coleta concluída: 5 novas, 1824 mantidas (1829 no total), 1 removidas por prazo encerrado e 4230 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
-    "dataInicial": "20261208",
-    "dataFinal": "20261211",
+    "dataInicial": "20261209",
+    "dataFinal": "20261212",
     "tamanhoPagina": 50,
     "modalidades": [
       4,
@@ -14,9 +14,9 @@
       8
     ],
     "paginasPorModalidade": {
-      "4": 17,
-      "6": 95,
-      "8": 212
+      "4": 14,
+      "6": 74,
+      "8": 161
     },
     "tentativasPorChamada": 3,
     "timeoutSegundos": 30,
@@ -27,70 +27,17 @@
     "paginasPendentesExpiradas": 0,
     "paginasPendentesRetentativa": [],
     "contagens": {
-      "novas": 107,
-      "mantidas": 1718,
-      "removidasPorPrazoEncerrado": 125,
-      "ignoradasPeloFiltro": 5365,
-      "totalFinal": 1825,
+      "novas": 5,
+      "mantidas": 1824,
+      "removidasPorPrazoEncerrado": 1,
+      "ignoradasPeloFiltro": 4230,
+      "totalFinal": 1829,
       "paginasPendentesRetentativa": 0,
       "paginasPendentesExpiradas": 0
     }
   },
-  "total": 1825,
+  "total": 1829,
   "registros": [
-    {
-      "amparoLegal": {
-        "codigo": 19,
-        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
-        "nome": "Lei 14.133/2021, Art. 75, II"
-      },
-      "anoCompra": 2026,
-      "dataAberturaProposta": "2026-12-02T00:00:00",
-      "dataAtualizacao": "2026-12-01T22:59:26",
-      "dataAtualizacaoGlobal": "2026-12-01T22:59:27",
-      "dataEncerramentoProposta": "2026-12-04T23:59:00",
-      "dataInclusao": "2026-12-01T22:59:26",
-      "dataPublicacaoPncp": "2026-12-01T22:59:26",
-      "emendaParlamentar": null,
-      "fontesOrcamentarias": [],
-      "informacaoComplementar": "",
-      "justificativaPresencial": "",
-      "linkProcessoEletronico": null,
-      "linkSistemaOrigem": "https://www.bocaiuva.mg.leg.br/transparencia/licitacoes-e-contratos/processos-licitatorios-1/ano-2026/processo-licitatorio-no-94-2026-dispensa-no-34-2026",
-      "modalidadeId": 8,
-      "modalidadeNome": "Dispensa",
-      "modoDisputaId": 4,
-      "modoDisputaNome": "Dispensa Com Disputa",
-      "numeroCompra": "34",
-      "numeroControlePNCP": "66451014000130-1-000109/2026",
-      "objetoCompra": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO FORNECIMENTO DE LICENÇAS DE SOFTWARE DE ANTIVIRUS CORPORATIVO PARA ATENDER AS DEMANDAS DA CAMARA MUNICIPAL DE BOCAIUVA",
-      "orgaoEntidade": {
-        "cnpj": "66451014000130",
-        "esferaId": "M",
-        "poderId": "L",
-        "razaoSocial": "BOCAIUVA CAMARA MUNICIPAL"
-      },
-      "orgaoSubRogado": null,
-      "processo": "94",
-      "sequencialCompra": 109,
-      "situacaoCompraId": 1,
-      "situacaoCompraNome": "Divulgada no PNCP",
-      "srp": false,
-      "tipoInstrumentoConvocatorioCodigo": 2,
-      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
-      "unidadeOrgao": {
-        "codigoIbge": "3107307",
-        "codigoUnidade": "001",
-        "municipioNome": "Bocaiúva",
-        "nomeUnidade": "BOCAIUVA CAMARA MUNICIPAL",
-        "ufNome": "Minas Gerais",
-        "ufSigla": "MG"
-      },
-      "unidadeSubRogada": null,
-      "usuarioNome": "HLH Assessoria e Consultoria Ltda",
-      "valorTotalEstimado": 0,
-      "valorTotalHomologado": null
-    },
     {
       "orgaoEntidade": {
         "cnpj": "13071253000106",
@@ -64514,6 +64461,66 @@
     },
     {
       "amparoLegal": {
+        "codigo": 19,
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II"
+      },
+      "anoCompra": 2026,
+      "dataAberturaProposta": "2026-12-14T08:00:00",
+      "dataAtualizacao": "2026-12-12T08:01:55",
+      "dataAtualizacaoGlobal": "2026-12-12T08:03:02",
+      "dataEncerramentoProposta": "2026-12-17T08:00:00",
+      "dataInclusao": "2026-12-12T08:01:55",
+      "dataPublicacaoPncp": "2026-12-12T08:01:55",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [
+        {
+          "codigo": 4,
+          "nome": "Federal",
+          "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-12T08:01:55"
+        }
+      ],
+      "informacaoComplementar": null,
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": "https://sigs.ufape.edu.br/sipac/protocolo/mesa_virtual/processo.jsf",
+      "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15668706002092026",
+      "modalidadeId": 8,
+      "modalidadeNome": "Dispensa",
+      "modoDisputaId": 4,
+      "modoDisputaNome": "Dispensa Com Disputa",
+      "numeroCompra": "209",
+      "numeroControlePNCP": "35872812000101-1-000133/2026",
+      "objetoCompra": "Aquisição de equipamentos de Tecnologia da Informação e Comunicação (TIC), destinados ao STI da Universidade Federal do Agreste de Pernambuco, Campus Garanhuns/PE. ",
+      "orgaoEntidade": {
+        "cnpj": "35872812000101",
+        "esferaId": "F",
+        "poderId": "E",
+        "razaoSocial": "UNIVERSIDADE FEDERAL DO AGRESTE DE PERNAMBUCO - UFAPE"
+      },
+      "orgaoSubRogado": null,
+      "processo": "23875.004169/2026-92",
+      "sequencialCompra": 133,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 2,
+      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+      "unidadeOrgao": {
+        "codigoIbge": "2606002",
+        "codigoUnidade": "156687",
+        "municipioNome": "Garanhuns",
+        "nomeUnidade": "UNIVERSIDADE FEDERAL DO AGRESTE DE PERNAMBUCO",
+        "ufNome": "Pernambuco",
+        "ufSigla": "PE"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Compras.gov.br",
+      "valorTotalEstimado": 64691.6,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
         "codigo": 1,
         "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
         "nome": "Lei 14.133/2021, Art. 28, I"
@@ -67946,6 +67953,59 @@
     },
     {
       "amparoLegal": {
+        "codigo": 80,
+        "descricao": "As contratações realizadas no âmbito das repartições públicas sediadas no exterior obedecerão às peculiaridades locais e aos princípios básicos estabelecidos nesta Lei, na forma de regulamentação específica a ser editada por ministro de Estado.",
+        "nome": "Lei 14.133/2021, Art. 1º, § 2º"
+      },
+      "anoCompra": 2026,
+      "dataAberturaProposta": "2026-12-14T10:00:00",
+      "dataAtualizacao": "2026-12-12T12:13:56",
+      "dataAtualizacaoGlobal": "2026-12-12T12:13:56",
+      "dataEncerramentoProposta": "2026-12-17T09:00:00",
+      "dataInclusao": "2026-12-12T12:13:56",
+      "dataPublicacaoPncp": "2026-12-12T12:13:56",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [],
+      "informacaoComplementar": null,
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": null,
+      "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]qo_bpqtA8KblH8Lhjz/UQIQNFOy/3bcp6XJjqgJGitdgMET_Pfg8hSpVEuJeLnQbbF_dT35A3v2lTJ9PtRlD/04PSYKlf61v27ILOd5lSPk=",
+      "modalidadeId": 8,
+      "modalidadeNome": "Dispensa",
+      "modoDisputaId": 4,
+      "modoDisputaNome": "Dispensa Com Disputa",
+      "numeroCompra": "020",
+      "numeroControlePNCP": "18392514000103-1-000058/2026",
+      "objetoCompra": "Contratação de empresa especializada para a prestação de serviços continuados de manutenção preventiva e corretiva de computadores, servidores, equipamentos de rede e demais componentes da infraestrutura de tecnologia da informação do Município de São José do Mantimento/MG.",
+      "orgaoEntidade": {
+        "cnpj": "18392514000103",
+        "esferaId": "M",
+        "poderId": "N",
+        "razaoSocial": "MUNICIPIO DE SAO JOSE DO MANTIMENTO"
+      },
+      "orgaoSubRogado": null,
+      "processo": "067/2026",
+      "sequencialCompra": 58,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 2,
+      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+      "unidadeOrgao": {
+        "codigoIbge": "3163607",
+        "codigoUnidade": "01",
+        "municipioNome": "São José do Mantimento",
+        "nomeUnidade": "Prefeitura Municipal São José do Mantimento",
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Bolsa Nacional De Compras - BNC",
+      "valorTotalEstimado": 52520,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
         "codigo": 19,
         "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
         "nome": "Lei 14.133/2021, Art. 75, II"
@@ -71330,6 +71390,59 @@
       "unidadeSubRogada": null,
       "usuarioNome": "Compras.gov.br",
       "valorTotalEstimado": 47659.72,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 19,
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II"
+      },
+      "anoCompra": 2026,
+      "dataAberturaProposta": "2026-12-12T09:47:13",
+      "dataAtualizacao": "2026-12-12T09:47:13",
+      "dataAtualizacaoGlobal": "2026-12-12T09:47:58",
+      "dataEncerramentoProposta": "2026-12-18T08:00:37",
+      "dataInclusao": "2026-12-12T09:47:13",
+      "dataPublicacaoPncp": "2026-12-12T09:47:13",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [],
+      "informacaoComplementar": null,
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": null,
+      "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/eletronico/visualizar/2026/34/1259760",
+      "modalidadeId": 8,
+      "modalidadeNome": "Dispensa",
+      "modoDisputaId": 4,
+      "modoDisputaNome": "Dispensa Com Disputa",
+      "numeroCompra": "34",
+      "numeroControlePNCP": "16695025000197-1-001489/2026",
+      "objetoCompra": "Aquisição de materiais de informática para a 9ª Região da Polícia Militar",
+      "orgaoEntidade": {
+        "cnpj": "16695025000197",
+        "esferaId": "E",
+        "poderId": "E",
+        "razaoSocial": "POLICIA MILITAR DO ESTADO DE MINAS GERAIS"
+      },
+      "orgaoSubRogado": null,
+      "processo": "1259760 000034/2026",
+      "sequencialCompra": 1489,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 2,
+      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+      "unidadeOrgao": {
+        "codigoIbge": "3170206",
+        "codigoUnidade": "1259760",
+        "municipioNome": "Uberlândia",
+        "nomeUnidade": "EM9RPM/9 RPM",
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Portal de Compras do Estado de Minas Gerais",
+      "valorTotalEstimado": 11415.22,
       "valorTotalHomologado": null
     },
     {
@@ -88089,6 +88202,59 @@
         "nome": "Lei 14.133/2021, Art. 28, I"
       },
       "anoCompra": 2026,
+      "dataAberturaProposta": "2026-12-12T08:27:12",
+      "dataAtualizacao": "2026-12-12T08:27:14",
+      "dataAtualizacaoGlobal": "2026-12-12T08:27:14",
+      "dataEncerramentoProposta": "2026-12-23T09:00:00",
+      "dataInclusao": "2026-12-12T08:27:14",
+      "dataPublicacaoPncp": "2026-12-12T08:27:14",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [],
+      "informacaoComplementar": null,
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": null,
+      "linkSistemaOrigem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/eletronico/visualizar/2026/23/1491031",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "modoDisputaId": 3,
+      "modoDisputaNome": "Aberto-Fechado",
+      "numeroCompra": "23",
+      "numeroControlePNCP": "05475103000121-1-000019/2026",
+      "objetoCompra": "Compra de SSD Interno Sata III, para compor o servidor de dados Dell PowerEdge R730, com garantia de 12 (doze) meses, sob a forma de entrega integral.",
+      "orgaoEntidade": {
+        "cnpj": "05475103000121",
+        "esferaId": "E",
+        "poderId": "E",
+        "razaoSocial": "SECRETARIA DE ESTADO DE GOVERNO"
+      },
+      "orgaoSubRogado": null,
+      "processo": "1491031 000023/2026",
+      "sequencialCompra": 19,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "unidadeOrgao": {
+        "codigoIbge": "3106200",
+        "codigoUnidade": "1491031",
+        "municipioNome": "Belo Horizonte",
+        "nomeUnidade": "DIRETORIA DE LOGISTICA E AQUISICOES",
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Portal de Compras do Estado de Minas Gerais",
+      "valorTotalEstimado": 105280,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "anoCompra": 2026,
       "dataAberturaProposta": "2026-12-09T08:00:00",
       "dataAtualizacao": "2026-12-08T15:23:56",
       "dataAtualizacaoGlobal": "2026-12-08T15:24:58",
@@ -94693,6 +94859,59 @@
       "unidadeSubRogada": null,
       "usuarioNome": "ECustomize Consultoria em Software S.A",
       "valorTotalEstimado": 160856.52,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "anoCompra": 2026,
+      "dataAberturaProposta": "2026-12-15T16:00:00",
+      "dataAtualizacao": "2026-12-12T07:02:35",
+      "dataAtualizacaoGlobal": "2026-12-12T07:02:35",
+      "dataEncerramentoProposta": "2027-01-04T07:59:00",
+      "dataInclusao": "2026-12-12T07:02:35",
+      "dataPublicacaoPncp": "2026-12-12T07:02:35",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [],
+      "informacaoComplementar": "",
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": null,
+      "linkSistemaOrigem": "",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "modoDisputaId": 3,
+      "modoDisputaNome": "Aberto-Fechado",
+      "numeroCompra": "91",
+      "numeroControlePNCP": "87599122000124-1-000249/2026",
+      "objetoCompra": "Aquisição de instrumentos musicais, equipamentos de sonorização, audiovisuais, de informática e demais materiais de apoio destinados ao desenvolvimento das atividades culturais da Secretaria Municipal de Cultura, Turismo e Eventos de Marau/RS, com recursos provenientes da Emenda Parlamentar nº 202628620017, vinculada ao Plano de Ação nº 09032026-095075.",
+      "orgaoEntidade": {
+        "cnpj": "87599122000124",
+        "esferaId": "M",
+        "poderId": "N",
+        "razaoSocial": "MUNICIPIO DE MARAU"
+      },
+      "orgaoSubRogado": null,
+      "processo": "91",
+      "sequencialCompra": 249,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "unidadeOrgao": {
+        "codigoIbge": "4311809",
+        "codigoUnidade": "1",
+        "municipioNome": "Marau",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE MARAU",
+        "ufNome": "Rio Grande do Sul",
+        "ufSigla": "RS"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Fiorilli Software",
+      "valorTotalEstimado": 0,
       "valorTotalHomologado": null
     },
     {
