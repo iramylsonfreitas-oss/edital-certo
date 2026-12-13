@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-12-12T17:44:40.049Z",
-  "status": "ok",
-  "mensagem": "Coleta concluída: 5 novas, 1824 mantidas (1829 no total), 1 removidas por prazo encerrado e 4230 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "atualizadoEm": "2026-12-13T07:19:47.950Z",
+  "status": "erro",
+  "mensagem": "O PNCP não respondeu com sucesso em nenhuma chamada. Os registros anteriores foram preservados. 3 página(s) ficaram registradas para nova tentativa e 0 página(s) pendente(s) expiraram. Erros: 9.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
-    "dataInicial": "20261209",
-    "dataFinal": "20261212",
+    "dataInicial": "20261210",
+    "dataFinal": "20261213",
     "tamanhoPagina": 50,
     "modalidades": [
       4,
@@ -14,9 +14,9 @@
       8
     ],
     "paginasPorModalidade": {
-      "4": 14,
-      "6": 74,
-      "8": 161
+      "4": 1,
+      "6": 1,
+      "8": 1
     },
     "tentativasPorChamada": 3,
     "timeoutSegundos": 30,
@@ -25,7 +25,32 @@
     "validadePaginasPendentesHoras": 24,
     "maximoRetentativasPendentes": 3,
     "paginasPendentesExpiradas": 0,
-    "paginasPendentesRetentativa": [],
+    "paginasPendentesRetentativa": [
+      {
+        "modalidadeId": 4,
+        "pagina": 1,
+        "dataInicial": "20261210",
+        "dataFinal": "20261213",
+        "criadaEm": "2026-12-13T07:20:04.881Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 6,
+        "pagina": 1,
+        "dataInicial": "20261210",
+        "dataFinal": "20261213",
+        "criadaEm": "2026-12-13T07:20:25.611Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 1,
+        "dataInicial": "20261210",
+        "dataFinal": "20261213",
+        "criadaEm": "2026-12-13T07:20:46.717Z",
+        "tentativasRetentativa": 0
+      }
+    ],
     "contagens": {
       "novas": 5,
       "mantidas": 1824,
