@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-12-17T21:47:16.314Z",
+  "atualizadoEm": "2026-12-18T03:58:50.840Z",
   "status": "erro",
-  "mensagem": "O PNCP não respondeu com sucesso em nenhuma chamada. Os registros anteriores foram preservados. 3 página(s) ficaram registradas para nova tentativa e 0 página(s) pendente(s) expiraram. Erros: 9.",
+  "mensagem": "O PNCP não respondeu com sucesso em nenhuma chamada. Os registros anteriores foram preservados. 6 página(s) ficaram registradas para nova tentativa e 0 página(s) pendente(s) expiraram. Erros: 18.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
-    "dataInicial": "20261214",
-    "dataFinal": "20261217",
+    "dataInicial": "20261215",
+    "dataFinal": "20261218",
     "tamanhoPagina": 50,
     "modalidades": [
       4,
@@ -32,7 +32,7 @@
         "dataInicial": "20261214",
         "dataFinal": "20261217",
         "criadaEm": "2026-12-17T21:47:47.871Z",
-        "tentativasRetentativa": 0
+        "tentativasRetentativa": 1
       },
       {
         "modalidadeId": 6,
@@ -40,7 +40,7 @@
         "dataInicial": "20261214",
         "dataFinal": "20261217",
         "criadaEm": "2026-12-17T21:48:19.352Z",
-        "tentativasRetentativa": 0
+        "tentativasRetentativa": 1
       },
       {
         "modalidadeId": 8,
@@ -48,6 +48,30 @@
         "dataInicial": "20261214",
         "dataFinal": "20261217",
         "criadaEm": "2026-12-17T21:48:50.833Z",
+        "tentativasRetentativa": 1
+      },
+      {
+        "modalidadeId": 4,
+        "pagina": 1,
+        "dataInicial": "20261215",
+        "dataFinal": "20261218",
+        "criadaEm": "2026-12-18T04:00:56.842Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 6,
+        "pagina": 1,
+        "dataInicial": "20261215",
+        "dataFinal": "20261218",
+        "criadaEm": "2026-12-18T04:01:28.324Z",
+        "tentativasRetentativa": 0
+      },
+      {
+        "modalidadeId": 8,
+        "pagina": 1,
+        "dataInicial": "20261215",
+        "dataFinal": "20261218",
+        "criadaEm": "2026-12-18T04:01:59.805Z",
         "tentativasRetentativa": 0
       }
     ],
