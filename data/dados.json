@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-19T11:30:04.964Z",
+  "atualizadoEm": "2026-12-19T16:32:22.800Z",
   "status": "erro",
-  "mensagem": "O PNCP não respondeu com sucesso em nenhuma chamada. Os registros anteriores foram preservados. 3 página(s) ficaram registradas para nova tentativa e 0 página(s) pendente(s) expiraram. Erros: 9.",
+  "mensagem": "O PNCP não respondeu com sucesso em nenhuma chamada. Os registros anteriores foram preservados. 3 página(s) ficaram registradas para nova tentativa e 0 página(s) pendente(s) expiraram. Erros: 18.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
@@ -31,7 +31,7 @@
         "pagina": 1,
         "dataInicial": "20261216",
         "dataFinal": "20261219",
-        "criadaEm": "2026-12-19T11:30:15.394Z",
+        "criadaEm": "2026-12-19T16:33:18.600Z",
         "tentativasRetentativa": 0
       },
       {
@@ -39,7 +39,7 @@
         "pagina": 1,
         "dataInicial": "20261216",
         "dataFinal": "20261219",
-        "criadaEm": "2026-12-19T11:30:30.390Z",
+        "criadaEm": "2026-12-19T16:33:33.614Z",
         "tentativasRetentativa": 0
       },
       {
@@ -47,7 +47,7 @@
         "pagina": 1,
         "dataInicial": "20261216",
         "dataFinal": "20261219",
-        "criadaEm": "2026-12-19T11:30:45.490Z",
+        "criadaEm": "2026-12-19T16:33:48.627Z",
         "tentativasRetentativa": 0
       }
     ],
