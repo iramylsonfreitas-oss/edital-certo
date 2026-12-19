@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-12-18T21:36:47.208Z",
+  "atualizadoEm": "2026-12-19T03:55:00.799Z",
   "status": "ok",
-  "mensagem": "Coleta concluída: 33 novas, 1586 mantidas (1619 no total), 2 removidas por prazo encerrado e 4516 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "mensagem": "Coleta concluída: 2 novas, 1617 mantidas (1619 no total), 2 removidas por prazo encerrado e 4486 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
-    "dataInicial": "20261215",
-    "dataFinal": "20261218",
+    "dataInicial": "20261216",
+    "dataFinal": "20261219",
     "tamanhoPagina": 50,
     "modalidades": [
       4,
@@ -14,9 +14,9 @@
       8
     ],
     "paginasPorModalidade": {
-      "4": 14,
-      "6": 92,
-      "8": 202
+      "4": 10,
+      "6": 68,
+      "8": 143
     },
     "tentativasPorChamada": 3,
     "timeoutSegundos": 30,
@@ -27,10 +27,10 @@
     "paginasPendentesExpiradas": 0,
     "paginasPendentesRetentativa": [],
     "contagens": {
-      "novas": 33,
-      "mantidas": 1586,
+      "novas": 2,
+      "mantidas": 1617,
       "removidasPorPrazoEncerrado": 2,
-      "ignoradasPeloFiltro": 4516,
+      "ignoradasPeloFiltro": 4486,
       "totalFinal": 1619,
       "paginasPendentesRetentativa": 0,
       "paginasPendentesExpiradas": 0
@@ -38,119 +38,6 @@
   },
   "total": 1619,
   "registros": [
-    {
-      "amparoLegal": {
-        "codigo": 19,
-        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
-        "nome": "Lei 14.133/2021, Art. 75, II"
-      },
-      "anoCompra": 2026,
-      "dataAberturaProposta": "2026-12-09T00:00:00",
-      "dataAtualizacao": "2026-12-08T10:31:44",
-      "dataAtualizacaoGlobal": "2026-12-09T12:49:18",
-      "dataEncerramentoProposta": "2026-12-11T23:59:00",
-      "dataInclusao": "2026-12-08T10:31:44",
-      "dataPublicacaoPncp": "2026-12-08T10:31:44",
-      "emendaParlamentar": null,
-      "fontesOrcamentarias": [
-        {
-          "codigo": 4,
-          "nome": "Federal",
-          "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
-          "dataInclusao": "2026-12-08T10:31:45"
-        }
-      ],
-      "informacaoComplementar": null,
-      "justificativaPresencial": null,
-      "linkProcessoEletronico": "https://colinasdosul.megasofttransparencia.com.br/contratos-convenios-e-licitacoes/dispensas-inexigibilidades?codigoDaLicitacao=3080",
-      "linkSistemaOrigem": null,
-      "modalidadeId": 8,
-      "modalidadeNome": "Dispensa",
-      "modoDisputaId": 4,
-      "modoDisputaNome": "Dispensa Com Disputa",
-      "numeroCompra": "(3080) | 16-0",
-      "numeroControlePNCP": "11381097000146-1-000049/2026",
-      "objetoCompra": "oficio 153/2026 - CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE DISPONIBILIZAÇÃO, HOSPEDAGEM EM NUVEM, MONITORAMENTO, SUPORTE E MANUTENÇÃO DO AMBIENTE DO SISTEMA DE INFORMAÇÃO E-SUS APS",
-      "orgaoEntidade": {
-        "cnpj": "11381097000146",
-        "esferaId": "M",
-        "poderId": "E",
-        "razaoSocial": "FUNDO MUNICIPAL DE SAUDE"
-      },
-      "orgaoSubRogado": null,
-      "processo": "4753/2026",
-      "sequencialCompra": 49,
-      "situacaoCompraId": 1,
-      "situacaoCompraNome": "Divulgada no PNCP",
-      "srp": false,
-      "tipoInstrumentoConvocatorioCodigo": 2,
-      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
-      "unidadeOrgao": {
-        "codigoIbge": "5205521",
-        "codigoUnidade": "43",
-        "municipioNome": "Colinas do Sul",
-        "nomeUnidade": "FUNDO MUNICIPAL DE SAÚDE - F M S",
-        "ufNome": "Goiás",
-        "ufSigla": "GO"
-      },
-      "unidadeSubRogada": null,
-      "usuarioNome": "Megasoft Informática",
-      "valorTotalEstimado": 64924.92,
-      "valorTotalHomologado": null
-    },
-    {
-      "amparoLegal": {
-        "codigo": 19,
-        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
-        "nome": "Lei 14.133/2021, Art. 75, II"
-      },
-      "anoCompra": 2026,
-      "dataAberturaProposta": "2026-12-09T00:00:00",
-      "dataAtualizacao": "2026-12-08T11:08:36",
-      "dataAtualizacaoGlobal": "2026-12-08T11:08:36",
-      "dataEncerramentoProposta": "2026-12-11T23:59:00",
-      "dataInclusao": "2026-12-08T11:08:36",
-      "dataPublicacaoPncp": "2026-12-08T11:08:36",
-      "emendaParlamentar": null,
-      "fontesOrcamentarias": [],
-      "informacaoComplementar": null,
-      "justificativaPresencial": null,
-      "linkProcessoEletronico": null,
-      "linkSistemaOrigem": "sai.io.org.br/site/PublicadoPncp/175315?localConsulta=2&title=2&cod=2577",
-      "modalidadeId": 8,
-      "modalidadeNome": "Dispensa",
-      "modoDisputaId": 4,
-      "modoDisputaNome": "Dispensa Com Disputa",
-      "numeroCompra": "060/2026",
-      "numeroControlePNCP": "14242200000165-1-000200/2026",
-      "objetoCompra": "Contratação de empresa especializada na prestação de serviços de manutenção preventiva e corretiva em impressoras, copiadoras e multifuncionais (a jato de tinta e a laser), incluindo recarga de cartuchos de toner e de tinta, bem como a reposição de peças, componentes e insumos necessários ao perfeito funcionamento dos equipamentos, a fim de atender às demandas das Secretarias Municipais de Administração e Planejamento, de Educação, de Saúde e de Assistência Social de Poções – BA.",
-      "orgaoEntidade": {
-        "cnpj": "14242200000165",
-        "esferaId": "M",
-        "poderId": "N",
-        "razaoSocial": "MUNICIPIO DE POCOES"
-      },
-      "orgaoSubRogado": null,
-      "processo": "294/2026",
-      "sequencialCompra": 200,
-      "situacaoCompraId": 1,
-      "situacaoCompraNome": "Divulgada no PNCP",
-      "srp": false,
-      "tipoInstrumentoConvocatorioCodigo": 2,
-      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
-      "unidadeOrgao": {
-        "codigoIbge": "2925105",
-        "codigoUnidade": "1",
-        "municipioNome": "Poções",
-        "nomeUnidade": "PREFEITURA MUNICIPAL DE POÇÕES - BA",
-        "ufNome": "Bahia",
-        "ufSigla": "BA"
-      },
-      "unidadeSubRogada": null,
-      "usuarioNome": "Instituto Municipal de Administração Pública - IMAP",
-      "valorTotalEstimado": 63274.92,
-      "valorTotalHomologado": null
-    },
     {
       "amparoLegal": {
         "codigo": 19,
@@ -62102,6 +61989,66 @@
         "nome": "Lei 14.133/2021, Art. 75, II"
       },
       "anoCompra": 2026,
+      "dataAberturaProposta": "2026-12-21T08:00:00",
+      "dataAtualizacao": "2026-12-18T19:43:43",
+      "dataAtualizacaoGlobal": "2026-12-18T19:44:46",
+      "dataEncerramentoProposta": "2026-12-28T08:00:00",
+      "dataInclusao": "2026-12-18T19:43:43",
+      "dataPublicacaoPncp": "2026-12-18T19:43:43",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [
+        {
+          "codigo": 4,
+          "nome": "Federal",
+          "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-18T19:43:43"
+        }
+      ],
+      "informacaoComplementar": null,
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": "https://sei.inep.gov.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=1934007",
+      "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15397806000882026",
+      "modalidadeId": 8,
+      "modalidadeNome": "Dispensa",
+      "modoDisputaId": 4,
+      "modoDisputaNome": "Dispensa Com Disputa",
+      "numeroCompra": "88",
+      "numeroControlePNCP": "01678363000143-1-000033/2026",
+      "objetoCompra": "Contratação de empresa para o fornecimento de licenças de softwares aplicativos CorelDraw Graphics Suite.",
+      "orgaoEntidade": {
+        "cnpj": "01678363000143",
+        "esferaId": "F",
+        "poderId": "E",
+        "razaoSocial": "INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANISIO TEIXEIRA"
+      },
+      "orgaoSubRogado": null,
+      "processo": "23036.003234/2026-44",
+      "sequencialCompra": 33,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 2,
+      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+      "unidadeOrgao": {
+        "codigoIbge": "5300108",
+        "codigoUnidade": "153978",
+        "municipioNome": "Brasília",
+        "nomeUnidade": "MEC/INEP/INST.NAC.DE EST.E PESQ.EDUCAC./DF",
+        "ufNome": "Distrito Federal",
+        "ufSigla": "DF"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Compras.gov.br",
+      "valorTotalEstimado": 53389.38,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 19,
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II"
+      },
+      "anoCompra": 2026,
       "dataAberturaProposta": "2026-12-17T16:53:33",
       "dataAtualizacao": "2026-12-17T16:53:34",
       "dataAtualizacaoGlobal": "2026-12-17T16:53:34",
@@ -84321,6 +84268,66 @@
       "unidadeSubRogada": null,
       "usuarioNome": "Compras.gov.br",
       "valorTotalEstimado": 0,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "anoCompra": 2027,
+      "dataAberturaProposta": "2026-12-21T09:00:00",
+      "dataAtualizacao": "2026-12-18T20:02:05",
+      "dataAtualizacaoGlobal": "2026-12-18T20:03:11",
+      "dataEncerramentoProposta": "2027-01-12T11:00:00",
+      "dataInclusao": "2026-12-18T20:02:05",
+      "dataPublicacaoPncp": "2026-12-18T20:02:05",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [
+        {
+          "codigo": 4,
+          "nome": "Federal",
+          "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-18T20:02:06"
+        }
+      ],
+      "informacaoComplementar": "As propostas deverão atender fielmente às especificações detalhadas no Termo de Referência",
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": null,
+      "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92631005000022027",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "modoDisputaId": 3,
+      "modoDisputaNome": "Aberto-Fechado",
+      "numeroCompra": "2",
+      "numeroControlePNCP": "63106843000197-1-000001/2027",
+      "objetoCompra": "Contratação de empresa especializada para fornecimento de solução integrada de segurança de redes corporativas em arquitetura de Alta Disponibilidade (HA Ativo/Passivo), composta por 2 appliances físicos do tipo Next-Generation Firewall, subscrição de licenc de proteção avançada contra ameaças por 60 meses, subscrição do serviço de relatórios e análises centralizadas em nuvem por 60 meses, e prestação de serviços especializados de instalação física/lóg , parametrização, testes e migração turnkey.",
+      "orgaoEntidade": {
+        "cnpj": "63106843000197",
+        "esferaId": "F",
+        "poderId": "E",
+        "razaoSocial": "CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SAO PAULO"
+      },
+      "orgaoSubRogado": null,
+      "processo": "0200/2026",
+      "sequencialCompra": 1,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "unidadeOrgao": {
+        "codigoIbge": "3550308",
+        "codigoUnidade": "926310",
+        "municipioNome": "São Paulo",
+        "nomeUnidade": "CONSELHO REGIONAL DE  MEDICINA DE SAO PAULO",
+        "ufNome": "São Paulo",
+        "ufSigla": "SP"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Compras.gov.br",
+      "valorTotalEstimado": 567846.97,
       "valorTotalHomologado": null
     },
     {
