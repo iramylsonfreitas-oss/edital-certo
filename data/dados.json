@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-19T16:32:22.800Z",
+  "atualizadoEm": "2026-12-19T20:53:19.282Z",
   "status": "erro",
   "mensagem": "O PNCP não respondeu com sucesso em nenhuma chamada. Os registros anteriores foram preservados. 3 página(s) ficaram registradas para nova tentativa e 0 página(s) pendente(s) expiraram. Erros: 18.",
   "parametros": {
@@ -31,7 +31,7 @@
         "pagina": 1,
         "dataInicial": "20261216",
         "dataFinal": "20261219",
-        "criadaEm": "2026-12-19T16:33:18.600Z",
+        "criadaEm": "2026-12-19T20:54:14.830Z",
         "tentativasRetentativa": 0
       },
       {
@@ -39,7 +39,7 @@
         "pagina": 1,
         "dataInicial": "20261216",
         "dataFinal": "20261219",
-        "criadaEm": "2026-12-19T16:33:33.614Z",
+        "criadaEm": "2026-12-19T20:54:29.845Z",
         "tentativasRetentativa": 0
       },
       {
@@ -47,7 +47,7 @@
         "pagina": 1,
         "dataInicial": "20261216",
         "dataFinal": "20261219",
-        "criadaEm": "2026-12-19T16:33:48.627Z",
+        "criadaEm": "2026-12-19T20:54:44.947Z",
         "tentativasRetentativa": 0
       }
     ],
