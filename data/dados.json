@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-20T11:39:40.084Z",
-  "status": "erro",
-  "mensagem": "O PNCP não respondeu com sucesso em nenhuma chamada. Os registros anteriores foram preservados. 6 página(s) ficaram registradas para nova tentativa e 0 página(s) pendente(s) expiraram. Erros: 27.",
+  "atualizadoEm": "2026-12-20T16:51:06.453Z",
+  "status": "ok",
+  "mensagem": "Coleta concluída: 5 novas, 1619 mantidas (1624 no total), 0 removidas por prazo encerrado e 2243 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
@@ -14,9 +14,9 @@
       8
     ],
     "paginasPorModalidade": {
-      "4": 1,
-      "6": 1,
-      "8": 1
+      "4": 8,
+      "6": 47,
+      "8": 96
     },
     "tentativasPorChamada": 3,
     "timeoutSegundos": 30,
@@ -25,67 +25,18 @@
     "validadePaginasPendentesHoras": 24,
     "maximoRetentativasPendentes": 3,
     "paginasPendentesExpiradas": 0,
-    "paginasPendentesRetentativa": [
-      {
-        "modalidadeId": 4,
-        "pagina": 1,
-        "dataInicial": "20261216",
-        "dataFinal": "20261219",
-        "criadaEm": "2026-12-19T23:44:23.773Z",
-        "tentativasRetentativa": 2
-      },
-      {
-        "modalidadeId": 6,
-        "pagina": 1,
-        "dataInicial": "20261216",
-        "dataFinal": "20261219",
-        "criadaEm": "2026-12-19T23:44:38.503Z",
-        "tentativasRetentativa": 2
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 1,
-        "dataInicial": "20261216",
-        "dataFinal": "20261219",
-        "criadaEm": "2026-12-19T23:44:53.507Z",
-        "tentativasRetentativa": 2
-      },
-      {
-        "modalidadeId": 4,
-        "pagina": 1,
-        "dataInicial": "20261217",
-        "dataFinal": "20261220",
-        "criadaEm": "2026-12-20T11:41:20.974Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 6,
-        "pagina": 1,
-        "dataInicial": "20261217",
-        "dataFinal": "20261220",
-        "criadaEm": "2026-12-20T11:41:35.993Z",
-        "tentativasRetentativa": 0
-      },
-      {
-        "modalidadeId": 8,
-        "pagina": 1,
-        "dataInicial": "20261217",
-        "dataFinal": "20261220",
-        "criadaEm": "2026-12-20T11:41:50.840Z",
-        "tentativasRetentativa": 0
-      }
-    ],
+    "paginasPendentesRetentativa": [],
     "contagens": {
-      "novas": 2,
-      "mantidas": 1617,
-      "removidasPorPrazoEncerrado": 2,
-      "ignoradasPeloFiltro": 4486,
-      "totalFinal": 1619,
+      "novas": 5,
+      "mantidas": 1619,
+      "removidasPorPrazoEncerrado": 0,
+      "ignoradasPeloFiltro": 2243,
+      "totalFinal": 1624,
       "paginasPendentesRetentativa": 0,
       "paginasPendentesExpiradas": 0
     }
   },
-  "total": 1619,
+  "total": 1624,
   "registros": [
     {
       "amparoLegal": {
@@ -70405,6 +70356,66 @@
     },
     {
       "amparoLegal": {
+        "codigo": 19,
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II"
+      },
+      "anoCompra": 2026,
+      "dataAberturaProposta": "2026-12-21T08:00:00",
+      "dataAtualizacao": "2026-12-19T18:20:33",
+      "dataAtualizacaoGlobal": "2026-12-19T18:28:35",
+      "dataEncerramentoProposta": "2026-12-30T12:00:00",
+      "dataInclusao": "2026-12-19T18:20:33",
+      "dataPublicacaoPncp": "2026-12-19T18:20:33",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [
+        {
+          "codigo": 4,
+          "nome": "Federal",
+          "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-19T18:20:33"
+        }
+      ],
+      "informacaoComplementar": null,
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": "https://sei.ibama.gov.br/sei/controlador.php?acao=arvore_visualizar&acao_origem=procedimento_visualizar&id_procedimento=29262756&infra_sistema=100000100&infra_unidade_atual=110000336&infra_hash=c0db91c0ee1690c1bc672e147a01544c5a5e25c3803b708effe529dc7df2b629",
+      "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=19310206000312026",
+      "modalidadeId": 8,
+      "modalidadeNome": "Dispensa",
+      "modoDisputaId": 4,
+      "modoDisputaNome": "Dispensa Com Disputa",
+      "numeroCompra": "31",
+      "numeroControlePNCP": "03659166002156-1-000242/2026",
+      "objetoCompra": "Contratação de empresa especializada  para  Outsourcing  de Impressão e cópia - sem papel - modalidade\nfranquia de páginas e excedentes à franquia,  incluindo equipamentos multifuncionais monocromáticos, manutenção e\nfornecimento de insumos necessários, exceto papel, e sistema de gerenciamento de bilhetagem, para atender  as\nnecessidades da Superintendência do IBAMA  no Amapá e Centro de Tratamento de Animais Silvestres(CETAS-AP)\nnos termos da tabela abaixo, conforme condições e exigências estab",
+      "orgaoEntidade": {
+        "cnpj": "03659166002156",
+        "esferaId": "F",
+        "poderId": "E",
+        "razaoSocial": "INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS-IBAMA"
+      },
+      "orgaoSubRogado": null,
+      "processo": "02004.000643/2026-96",
+      "sequencialCompra": 242,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 2,
+      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+      "unidadeOrgao": {
+        "codigoIbge": "1600303",
+        "codigoUnidade": "193102",
+        "municipioNome": "Macapá",
+        "nomeUnidade": "IBAMA - SUPERINTENDENCIA ESTADUAL/AP",
+        "ufNome": "Amapá",
+        "ufSigla": "AP"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Compras.gov.br",
+      "valorTotalEstimado": 10080,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
         "codigo": 1,
         "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
         "nome": "Lei 14.133/2021, Art. 28, I"
@@ -73835,6 +73846,126 @@
         "nome": "Lei 14.133/2021, Art. 28, I"
       },
       "anoCompra": 2026,
+      "dataAberturaProposta": "2026-12-18T08:00:00",
+      "dataAtualizacao": "2026-12-19T12:41:08",
+      "dataAtualizacaoGlobal": "2026-12-19T12:42:12",
+      "dataEncerramentoProposta": "2027-01-05T09:00:00",
+      "dataInclusao": "2026-12-19T12:41:08",
+      "dataPublicacaoPncp": "2026-12-19T12:41:08",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [
+        {
+          "codigo": 4,
+          "nome": "Federal",
+          "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-19T12:41:09"
+        }
+      ],
+      "informacaoComplementar": null,
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": "https://suap.ifpb.edu.br/processo_eletronico/processo/379891/",
+      "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15828105001112026",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "modoDisputaId": 3,
+      "modoDisputaNome": "Aberto-Fechado",
+      "numeroCompra": "111",
+      "numeroControlePNCP": "10783898000175-1-000331/2026",
+      "objetoCompra": "Aquisição de equipamentos, materiais e suprimentos de Tecnologia da Informação.",
+      "orgaoEntidade": {
+        "cnpj": "10783898000175",
+        "esferaId": "F",
+        "poderId": "E",
+        "razaoSocial": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DA PARAIBA"
+      },
+      "orgaoSubRogado": null,
+      "processo": "23325.004898.2026-75",
+      "sequencialCompra": 331,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": true,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "unidadeOrgao": {
+        "codigoIbge": "2504009",
+        "codigoUnidade": "158281",
+        "municipioNome": "Campina Grande",
+        "nomeUnidade": "INST.FED.DA PARAIBA/CAMPUS CAMPINA GRANDE",
+        "ufNome": "Paraíba",
+        "ufSigla": "PB"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Compras.gov.br",
+      "valorTotalEstimado": 780511.39,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "anoCompra": 2026,
+      "dataAberturaProposta": "2026-12-18T09:00:00",
+      "dataAtualizacao": "2026-12-19T12:44:07",
+      "dataAtualizacaoGlobal": "2026-12-19T12:45:07",
+      "dataEncerramentoProposta": "2027-01-05T09:00:00",
+      "dataInclusao": "2026-12-19T12:44:07",
+      "dataPublicacaoPncp": "2026-12-19T12:44:07",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [
+        {
+          "codigo": 4,
+          "nome": "Federal",
+          "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-19T12:44:07"
+        }
+      ],
+      "informacaoComplementar": null,
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": "https://licitacoeseb.4rm.eb.mil.br/home",
+      "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16012105001742026",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "modoDisputaId": 3,
+      "modoDisputaNome": "Aberto-Fechado",
+      "numeroCompra": "174",
+      "numeroControlePNCP": "00394452000103-1-026434/2026",
+      "objetoCompra": "Aquisição de material de TIC (switches e acessórios)",
+      "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "esferaId": "F",
+        "poderId": "E",
+        "razaoSocial": "COMANDO DO EXERCITO"
+      },
+      "orgaoSubRogado": null,
+      "processo": "64580008936202625",
+      "sequencialCompra": 26434,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "unidadeOrgao": {
+        "codigoIbge": "3136702",
+        "codigoUnidade": "160121",
+        "municipioNome": "Juiz de Fora",
+        "nomeUnidade": "HOSPITAL GERAL DE JUIZ DE FORA",
+        "ufNome": "Minas Gerais",
+        "ufSigla": "MG"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Compras.gov.br",
+      "valorTotalEstimado": 263393.94,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "anoCompra": 2026,
       "dataAberturaProposta": "2026-12-21T10:00:00",
       "dataAtualizacao": "2026-12-18T11:42:18",
       "dataAtualizacaoGlobal": "2026-12-18T11:52:28",
@@ -76348,6 +76479,66 @@
       "unidadeSubRogada": null,
       "usuarioNome": "ECustomize Consultoria em Software S.A",
       "valorTotalEstimado": 83785.46,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "anoCompra": 2027,
+      "dataAberturaProposta": "2026-12-18T08:00:00",
+      "dataAtualizacao": "2026-12-19T12:41:08",
+      "dataAtualizacaoGlobal": "2026-12-19T12:42:13",
+      "dataEncerramentoProposta": "2027-01-06T09:00:00",
+      "dataInclusao": "2026-12-19T12:41:08",
+      "dataPublicacaoPncp": "2026-12-19T12:41:08",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [
+        {
+          "codigo": 4,
+          "nome": "Federal",
+          "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-19T12:41:08"
+        }
+      ],
+      "informacaoComplementar": null,
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": "https://www.gov.br/pf/pt-br/assuntos/licitacoes/2026/mato-grosso/",
+      "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=20037405000382027",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "modoDisputaId": 3,
+      "modoDisputaNome": "Aberto-Fechado",
+      "numeroCompra": "38",
+      "numeroControlePNCP": "00394494000136-1-000009/2027",
+      "objetoCompra": "Trata-se da necessidade de contratação de empresa especializada na prestação de serviços de suporte à infraestrutura de Tecnologia da Informação e Comunicação TIC, de 2º e 3º nível, para atendimento ao usuário de serviços de informática e sustentação da infraestrutura de TIC.",
+      "orgaoEntidade": {
+        "cnpj": "00394494000136",
+        "esferaId": "F",
+        "poderId": "E",
+        "razaoSocial": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA"
+      },
+      "orgaoSubRogado": null,
+      "processo": "08320.006676/2026-43",
+      "sequencialCompra": 9,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "unidadeOrgao": {
+        "codigoIbge": "5103403",
+        "codigoUnidade": "200374",
+        "municipioNome": "Cuiabá",
+        "nomeUnidade": "SUPERINTENDENCIA REG.DEP.POLICIA FEDERAL - MT",
+        "ufNome": "Mato Grosso",
+        "ufSigla": "MT"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Compras.gov.br",
+      "valorTotalEstimado": 1966903.8,
       "valorTotalHomologado": null
     },
     {
@@ -80707,6 +80898,66 @@
       "unidadeSubRogada": null,
       "usuarioNome": "Compras.gov.br",
       "valorTotalEstimado": 22763834.23,
+      "valorTotalHomologado": null
+    },
+    {
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "anoCompra": 2027,
+      "dataAberturaProposta": "2026-12-18T08:00:00",
+      "dataAtualizacao": "2026-12-19T12:41:08",
+      "dataAtualizacaoGlobal": "2026-12-19T12:42:11",
+      "dataEncerramentoProposta": "2027-01-08T13:00:00",
+      "dataInclusao": "2026-12-19T12:41:08",
+      "dataPublicacaoPncp": "2026-12-19T12:41:08",
+      "emendaParlamentar": null,
+      "fontesOrcamentarias": [
+        {
+          "codigo": 4,
+          "nome": "Federal",
+          "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-19T12:41:08"
+        }
+      ],
+      "informacaoComplementar": "\n\n",
+      "justificativaPresencial": null,
+      "linkProcessoEletronico": "https://sei.trf2.jus.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=2154394",
+      "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09001405000022027",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "modoDisputaId": 3,
+      "modoDisputaNome": "Aberto-Fechado",
+      "numeroCompra": "2",
+      "numeroControlePNCP": "00508903000188-1-000024/2027",
+      "objetoCompra": "Contratação de serviços técnicos especializados na área de tecnologia da informação para suporte aos usuários e clientes de soluções de tecnologia da informação da Seção Judiciária do Espírito Santo, abrangendo a execução de rotinas periódicas, orientação e esclarecimento de dúvidas, recebimento, registro, análise, diagnóstico e atendimento de solicitações, baseados nas práticas da biblioteca ITIL",
+      "orgaoEntidade": {
+        "cnpj": "00508903000188",
+        "esferaId": "F",
+        "poderId": "J",
+        "razaoSocial": "JUSTICA FEDERAL DE PRIMEIRA INSTANCIA"
+      },
+      "orgaoSubRogado": null,
+      "processo": "0004403-59.2026.4.02.8002",
+      "sequencialCompra": 24,
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "srp": false,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "unidadeOrgao": {
+        "codigoIbge": "3205309",
+        "codigoUnidade": "090014",
+        "municipioNome": "Vitória",
+        "nomeUnidade": "JUSTICA FEDERAL DE 1A. INSTANCIA - ES",
+        "ufNome": "Espírito Santo",
+        "ufSigla": "ES"
+      },
+      "unidadeSubRogada": null,
+      "usuarioNome": "Compras.gov.br",
+      "valorTotalEstimado": 1886742.84,
       "valorTotalHomologado": null
     },
     {
