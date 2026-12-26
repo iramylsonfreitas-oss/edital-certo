@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-26T09:26:39.209Z",
+  "atualizadoEm": "2026-12-26T17:20:08.687Z",
   "status": "ok",
-  "mensagem": "Coleta concluída: 0 novas, 1102 mantidas (1102 no total), 4 removidas por prazo encerrado e 1307 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "mensagem": "Coleta concluída: 0 novas, 1101 mantidas (1101 no total), 1 removidas por prazo encerrado e 641 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
@@ -28,69 +28,16 @@
     "paginasPendentesRetentativa": [],
     "contagens": {
       "novas": 0,
-      "mantidas": 1102,
-      "removidasPorPrazoEncerrado": 4,
-      "ignoradasPeloFiltro": 1307,
-      "totalFinal": 1102,
+      "mantidas": 1101,
+      "removidasPorPrazoEncerrado": 1,
+      "ignoradasPeloFiltro": 641,
+      "totalFinal": 1101,
       "paginasPendentesRetentativa": 0,
       "paginasPendentesExpiradas": 0
     }
   },
-  "total": 1102,
+  "total": 1101,
   "registros": [
-    {
-      "orgaoEntidade": {
-        "cnpj": "14109763000180",
-        "razaoSocial": "MUNICIPIO DE CAMACARI",
-        "poderId": "N",
-        "esferaId": "M"
-      },
-      "valorTotalHomologado": null,
-      "dataInclusao": "2026-11-19T17:02:38",
-      "dataAtualizacao": "2026-11-19T17:02:38",
-      "anoCompra": 2026,
-      "srp": false,
-      "sequencialCompra": 300,
-      "numeroCompra": "07882026",
-      "objetoCompra": "Contratação de 01 (uma) subscrição de licença da plataforma Zoom Meetings, tipo Business, na modalidade SaaS (Software as a Service), versão profissional para videoconferência, por meio de licenciamento de software, na sua versão mais atualizada, com capacidade para até 100 participantes, com duração superior aos 40 minutos, com vigência de 12 meses.",
-      "dataAberturaProposta": "2026-10-20T10:00:00",
-      "dataEncerramentoProposta": "2026-12-19T10:00:00",
-      "unidadeOrgao": {
-        "ufNome": "Bahia",
-        "ufSigla": "BA",
-        "municipioNome": "Camaçari",
-        "codigoIbge": "2905701",
-        "codigoUnidade": "0505",
-        "nomeUnidade": "SEFAZ - SECRETARIA MUNICIPAL DE FAZENDA"
-      },
-      "unidadeSubRogada": null,
-      "amparoLegal": {
-        "nome": "Lei 14.133/2021, Art. 75, II",
-        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
-        "codigo": 19
-      },
-      "linkSistemaOrigem": null,
-      "linkProcessoEletronico": null,
-      "justificativaPresencial": null,
-      "informacaoComplementar": null,
-      "dataAtualizacaoGlobal": "2026-11-19T17:02:38",
-      "dataPublicacaoPncp": "2026-11-19T17:02:38",
-      "emendaParlamentar": null,
-      "processo": "07882026",
-      "orgaoSubRogado": null,
-      "numeroControlePNCP": "14109763000180-1-000300/2026",
-      "tipoInstrumentoConvocatorioCodigo": 2,
-      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
-      "valorTotalEstimado": 1489.9,
-      "modalidadeId": 8,
-      "modalidadeNome": "Dispensa",
-      "modoDisputaId": 4,
-      "modoDisputaNome": "Dispensa Com Disputa",
-      "fontesOrcamentarias": [],
-      "situacaoCompraId": 1,
-      "situacaoCompraNome": "Divulgada no PNCP",
-      "usuarioNome": "SUDOESTE INFORMATICA E CONSULTORIA LTDA"
-    },
     {
       "amparoLegal": {
         "codigo": 1,
