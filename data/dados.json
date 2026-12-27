@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-27T04:25:28.520Z",
+  "atualizadoEm": "2026-12-27T12:41:31.958Z",
   "status": "ok",
-  "mensagem": "Coleta concluída: 0 novas, 1101 mantidas (1101 no total), 0 removidas por prazo encerrado e 202 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "mensagem": "Coleta concluída: 1 novas, 1101 mantidas (1102 no total), 0 removidas por prazo encerrado e 114 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
@@ -27,16 +27,16 @@
     "paginasPendentesExpiradas": 0,
     "paginasPendentesRetentativa": [],
     "contagens": {
-      "novas": 0,
+      "novas": 1,
       "mantidas": 1101,
       "removidasPorPrazoEncerrado": 0,
-      "ignoradasPeloFiltro": 202,
-      "totalFinal": 1101,
+      "ignoradasPeloFiltro": 114,
+      "totalFinal": 1102,
       "paginasPendentesRetentativa": 0,
       "paginasPendentesExpiradas": 0
     }
   },
-  "total": 1101,
+  "total": 1102,
   "registros": [
     {
       "amparoLegal": {
@@ -34653,6 +34653,59 @@
       "linkProcessoEletronico": null,
       "usuarioNome": "ECustomize Consultoria em Software S.A",
       "valorTotalEstimado": 253883.86,
+      "valorTotalHomologado": null,
+      "emendaParlamentar": null
+    },
+    {
+      "numeroControlePNCP": "10572048000128-1-001754/2026",
+      "sequencialCompra": 1754,
+      "numeroCompra": "1832",
+      "anoCompra": 2026,
+      "processo": "1832.2026.CCD- HPBC.DL.1636.SES.FES-PE",
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "orgaoEntidade": {
+        "cnpj": "10572048000128",
+        "esferaId": "E",
+        "poderId": "E",
+        "razaoSocial": "SECRETARIA DE SAUDE"
+      },
+      "unidadeOrgao": {
+        "codigoIbge": "2604106",
+        "codigoUnidade": "5795",
+        "municipioNome": "Caruaru",
+        "nomeUnidade": "[P]-SECRETARIA DE SAÚDE",
+        "ufNome": "Pernambuco",
+        "ufSigla": "PE"
+      },
+      "orgaoSubRogado": null,
+      "unidadeSubRogada": null,
+      "tipoInstrumentoConvocatorioCodigo": 2,
+      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+      "modalidadeId": 8,
+      "modalidadeNome": "Dispensa",
+      "justificativaPresencial": null,
+      "modoDisputaId": 4,
+      "modoDisputaNome": "Dispensa Com Disputa",
+      "amparoLegal": {
+        "codigo": 19,
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II"
+      },
+      "fontesOrcamentarias": [],
+      "objetoCompra": "DISPENSA DE LICITAÇÃO PARA AQUISIÇÃO DE EQUIPAMENTO DE INFORMÁTICA - SWITCH, PARA ATENDER AS NECESSIDADES DO HOSPITAL REGIONAL BELARMINO CORREIA",
+      "informacaoComplementar": null,
+      "srp": false,
+      "dataAberturaProposta": "2026-12-28T09:00:00",
+      "dataEncerramentoProposta": "2027-01-04T09:00:00",
+      "dataPublicacaoPncp": "2026-12-27T08:03:53",
+      "dataInclusao": "2026-12-27T08:03:53",
+      "dataAtualizacao": "2026-12-27T08:03:53",
+      "dataAtualizacaoGlobal": "2026-12-27T08:03:53",
+      "linkSistemaOrigem": "www.peintegrado.pe.gov.br/Portal/Pages/DispensaLicitacoes.aspx?ncdmodulo=19&sdsprocesso=1832.2026.CCD- HPBC.DL.1636.SES.FES-PE&nCdProcesso=171559&nCdSituacao=1",
+      "linkProcessoEletronico": null,
+      "usuarioNome": "Secretaria de Administração do Estado de Pernambuco",
+      "valorTotalEstimado": 19853.9,
       "valorTotalHomologado": null,
       "emendaParlamentar": null
     },
