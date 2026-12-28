@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-12-28T00:35:02.223Z",
+  "atualizadoEm": "2026-12-28T10:52:06.145Z",
   "status": "ok",
-  "mensagem": "Coleta concluída: 1 novas, 1101 mantidas (1102 no total), 1 removidas por prazo encerrado e 20 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "mensagem": "Coleta concluída: 3 novas, 1101 mantidas (1104 no total), 1 removidas por prazo encerrado e 81 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
-    "dataInicial": "20261224",
-    "dataFinal": "20261227",
+    "dataInicial": "20261225",
+    "dataFinal": "20261228",
     "tamanhoPagina": 50,
     "modalidades": [
       4,
@@ -15,8 +15,8 @@
     ],
     "paginasPorModalidade": {
       "4": 1,
-      "6": 5,
-      "8": 6
+      "6": 2,
+      "8": 2
     },
     "tentativasPorChamada": 3,
     "timeoutSegundos": 30,
@@ -27,70 +27,17 @@
     "paginasPendentesExpiradas": 0,
     "paginasPendentesRetentativa": [],
     "contagens": {
-      "novas": 1,
+      "novas": 3,
       "mantidas": 1101,
       "removidasPorPrazoEncerrado": 1,
-      "ignoradasPeloFiltro": 20,
-      "totalFinal": 1102,
+      "ignoradasPeloFiltro": 81,
+      "totalFinal": 1104,
       "paginasPendentesRetentativa": 0,
       "paginasPendentesExpiradas": 0
     }
   },
-  "total": 1102,
+  "total": 1104,
   "registros": [
-    {
-      "amparoLegal": {
-        "codigo": 1,
-        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
-        "nome": "Lei 14.133/2021, Art. 28, I"
-      },
-      "anoCompra": 2026,
-      "dataAberturaProposta": "2026-12-03T16:00:00",
-      "dataAtualizacao": "2026-12-03T15:14:53",
-      "dataAtualizacaoGlobal": "2026-12-03T15:14:53",
-      "dataEncerramentoProposta": "2026-12-21T07:30:00",
-      "dataInclusao": "2026-12-03T15:14:53",
-      "dataPublicacaoPncp": "2026-12-03T15:14:53",
-      "emendaParlamentar": null,
-      "fontesOrcamentarias": [],
-      "informacaoComplementar": null,
-      "justificativaPresencial": null,
-      "linkProcessoEletronico": null,
-      "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]brx85x0PnlmNwa6Vj8jWZMQmmNPZ2ycacoo/wD2nlT/csDdMCGkcMY5Y2vE7Wp1PwO57mB1ZEMlzAbW0xyrBbcIcfxdSq1yWOGhWOi5jWc0=",
-      "modalidadeId": 6,
-      "modalidadeNome": "Pregão - Eletrônico",
-      "modoDisputaId": 1,
-      "modoDisputaNome": "Aberto",
-      "numeroCompra": "006",
-      "numeroControlePNCP": "08626506000112-1-000014/2026",
-      "objetoCompra": "A presente licitação tem como objeto a Contratação de empresa para aquisição de instrumentos musicais, materiais e equipamentos de sonorização, equipamentos fotográficos e de informática, eletrodomésticos e equipamentos destinados à panificação, incluindo forno para pizza e máquina para fabricação de pão, destinados ao atendimento das necessidades do Centro de Referência de Assistência Social – CRAS, com recursos provenientes do saldo de emenda parlamentar, vinculada ao cadastro no Sistema de Ge",
-      "orgaoEntidade": {
-        "cnpj": "08626506000112",
-        "esferaId": "M",
-        "poderId": "E",
-        "razaoSocial": "FUNDO MUNICIPAL DE ACAO SOCIAL DE FERREIROS PERNAMBUCO"
-      },
-      "orgaoSubRogado": null,
-      "processo": "016/2026",
-      "sequencialCompra": 14,
-      "situacaoCompraId": 1,
-      "situacaoCompraNome": "Divulgada no PNCP",
-      "srp": false,
-      "tipoInstrumentoConvocatorioCodigo": 1,
-      "tipoInstrumentoConvocatorioNome": "Edital",
-      "unidadeOrgao": {
-        "codigoIbge": "2605509",
-        "codigoUnidade": "1",
-        "municipioNome": "Ferreiros",
-        "nomeUnidade": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE FERREIROS",
-        "ufNome": "Pernambuco",
-        "ufSigla": "PE"
-      },
-      "unidadeSubRogada": null,
-      "usuarioNome": "Bolsa Nacional De Compras - BNC",
-      "valorTotalEstimado": 92724.45,
-      "valorTotalHomologado": null
-    },
     {
       "amparoLegal": {
         "codigo": 19,
@@ -51522,6 +51469,66 @@
       "emendaParlamentar": null
     },
     {
+      "numeroControlePNCP": "32243347000151-1-000005/2027",
+      "sequencialCompra": 5,
+      "numeroCompra": "7",
+      "anoCompra": 2027,
+      "processo": "0021060-82.2026.4.02.8000",
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "orgaoEntidade": {
+        "cnpj": "32243347000151",
+        "esferaId": "F",
+        "poderId": "J",
+        "razaoSocial": "TRIBUNAL REGIONAL FEDERAL DA 2 REGIAO"
+      },
+      "unidadeOrgao": {
+        "codigoIbge": "3304557",
+        "codigoUnidade": "090028",
+        "municipioNome": "Rio de Janeiro",
+        "nomeUnidade": "TRIBUNAL REGIONAL FEDERAL DA 2A. REGIAO",
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ"
+      },
+      "orgaoSubRogado": null,
+      "unidadeSubRogada": null,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "justificativaPresencial": null,
+      "modoDisputaId": 1,
+      "modoDisputaNome": "Aberto",
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "fontesOrcamentarias": [
+        {
+          "codigo": 4,
+          "nome": "Federal",
+          "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-28T04:00:01"
+        }
+      ],
+      "objetoCompra": "Aquisição, através de Sistema de Registro de Preços, de cartuchos de toner originais destinados às impressoras HP LaserJet Pro 4303fdw e de cartuchos de toner originais ou compatíveis destinados às impressoras HP LaserJet Pro 408dn, conforme especificações estipuladas no Termo de Referência - Anexo I deste Edital.",
+      "informacaoComplementar": null,
+      "srp": true,
+      "dataAberturaProposta": "2026-12-28T08:00:00",
+      "dataEncerramentoProposta": "2027-01-12T13:00:00",
+      "dataPublicacaoPncp": "2026-12-28T04:00:01",
+      "dataInclusao": "2026-12-28T04:00:01",
+      "dataAtualizacao": "2026-12-28T04:00:01",
+      "dataAtualizacaoGlobal": "2026-12-28T04:01:04",
+      "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09002805000072027",
+      "linkProcessoEletronico": "https://sei.trf2.jus.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2297815&infra_sistema=100000100&infra_unidade_atual=110000988&infra_hash=981a8ad4fff35a7766c1f1e118c629cb8e7ce0167b645ea590a5265a82b3dcec",
+      "usuarioNome": "Compras.gov.br",
+      "valorTotalEstimado": 113154.72,
+      "valorTotalHomologado": null,
+      "emendaParlamentar": null
+    },
+    {
       "numeroControlePNCP": "00550694000130-1-000089/2026",
       "sequencialCompra": 89,
       "numeroCompra": "24 | Processo 593",
@@ -55216,6 +55223,66 @@
       "emendaParlamentar": null
     },
     {
+      "numeroControlePNCP": "00394452000103-1-001355/2027",
+      "sequencialCompra": 1355,
+      "numeroCompra": "55",
+      "anoCompra": 2027,
+      "processo": "64103.007592/2026-62",
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "orgaoEntidade": {
+        "cnpj": "00394452000103",
+        "esferaId": "F",
+        "poderId": "E",
+        "razaoSocial": "COMANDO DO EXERCITO"
+      },
+      "unidadeOrgao": {
+        "codigoIbge": "5211909",
+        "codigoUnidade": "160102",
+        "municipioNome": "Jataí",
+        "nomeUnidade": "41 BATALHAO DE INFANTARIA MOTORIZADO-MEX/GO",
+        "ufNome": "Goiás",
+        "ufSigla": "GO"
+      },
+      "orgaoSubRogado": null,
+      "unidadeSubRogada": null,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "justificativaPresencial": null,
+      "modoDisputaId": 3,
+      "modoDisputaNome": "Aberto-Fechado",
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "fontesOrcamentarias": [
+        {
+          "codigo": 4,
+          "nome": "Federal",
+          "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-28T04:00:01"
+        }
+      ],
+      "objetoCompra": "Serviços de manutenção de impressoras, preventivas e corretivas.",
+      "informacaoComplementar": null,
+      "srp": true,
+      "dataAberturaProposta": "2026-12-28T09:00:00",
+      "dataEncerramentoProposta": "2027-01-14T09:00:00",
+      "dataPublicacaoPncp": "2026-12-28T04:00:01",
+      "dataInclusao": "2026-12-28T04:00:01",
+      "dataAtualizacao": "2026-12-28T04:00:01",
+      "dataAtualizacaoGlobal": "2026-12-28T04:01:06",
+      "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16010205000552027",
+      "linkProcessoEletronico": "https://licitacoeseb.11rm.eb.mil.br",
+      "usuarioNome": "Compras.gov.br",
+      "valorTotalEstimado": 91621.17,
+      "valorTotalHomologado": null,
+      "emendaParlamentar": null
+    },
+    {
       "amparoLegal": {
         "codigo": 1,
         "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
@@ -56466,6 +56533,66 @@
       "linkProcessoEletronico": "https://prodam.am.gov.br/acesso-a-informacao/categoria/licitacoes/",
       "usuarioNome": "Compras.gov.br",
       "valorTotalEstimado": 676925.13,
+      "valorTotalHomologado": null,
+      "emendaParlamentar": null
+    },
+    {
+      "numeroControlePNCP": "03589068000146-1-000097/2026",
+      "sequencialCompra": 97,
+      "numeroCompra": "124",
+      "anoCompra": 2026,
+      "processo": "33910.000302/2026-11",
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "orgaoEntidade": {
+        "cnpj": "03589068000146",
+        "esferaId": "F",
+        "poderId": "E",
+        "razaoSocial": "AGENCIA NACIONAL DE SAUDE SUPLEMENTAR"
+      },
+      "unidadeOrgao": {
+        "codigoIbge": "3304557",
+        "codigoUnidade": "253003",
+        "municipioNome": "Rio de Janeiro",
+        "nomeUnidade": "AGENCIA NACIONAL DE SAUDE SUPLEMENTAR/RJ",
+        "ufNome": "Rio de Janeiro",
+        "ufSigla": "RJ"
+      },
+      "orgaoSubRogado": null,
+      "unidadeSubRogada": null,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "justificativaPresencial": null,
+      "modoDisputaId": 1,
+      "modoDisputaNome": "Aberto",
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "fontesOrcamentarias": [
+        {
+          "codigo": 4,
+          "nome": "Federal",
+          "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-28T04:00:02"
+        }
+      ],
+      "objetoCompra": "Contratação de licenças do software Adobe Creative Cloud para atendimento às demandas institucionais da Agência Nacional de Saúde Suplementar (ANS), incluindo produção de materiais gráficos, edição de imagens e vídeos, criação de newsletters e elaboração de documentos institucionais. A solução também é utilizada para aplicação de tarjas em documentos, garantindo conformidade com a Lei Geral de Proteção de Dados (LGPD).",
+      "informacaoComplementar": null,
+      "srp": false,
+      "dataAberturaProposta": "2026-12-28T08:00:00",
+      "dataEncerramentoProposta": "2027-01-15T10:00:00",
+      "dataPublicacaoPncp": "2026-12-28T04:00:01",
+      "dataInclusao": "2026-12-28T04:00:01",
+      "dataAtualizacao": "2026-12-28T04:00:01",
+      "dataAtualizacaoGlobal": "2026-12-28T04:15:05",
+      "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25300305001242026",
+      "linkProcessoEletronico": "https://sei.ans.gov.br/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=35253016&infra_sistema=100000100&infra_unidade_atual=110000960&infra_hash=4012151c491a52e5d922c271fd00225981e0f4353f6899d47a30dea7320766fe",
+      "usuarioNome": "Compras.gov.br",
+      "valorTotalEstimado": 695238.79,
       "valorTotalHomologado": null,
       "emendaParlamentar": null
     },
