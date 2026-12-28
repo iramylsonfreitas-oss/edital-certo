@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-27T19:26:50.708Z",
+  "atualizadoEm": "2026-12-28T00:35:02.223Z",
   "status": "ok",
-  "mensagem": "Coleta concluída: 0 novas, 1102 mantidas (1102 no total), 0 removidas por prazo encerrado e 33 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "mensagem": "Coleta concluída: 1 novas, 1101 mantidas (1102 no total), 1 removidas por prazo encerrado e 20 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
@@ -27,10 +27,10 @@
     "paginasPendentesExpiradas": 0,
     "paginasPendentesRetentativa": [],
     "contagens": {
-      "novas": 0,
-      "mantidas": 1102,
-      "removidasPorPrazoEncerrado": 0,
-      "ignoradasPeloFiltro": 33,
+      "novas": 1,
+      "mantidas": 1101,
+      "removidasPorPrazoEncerrado": 1,
+      "ignoradasPeloFiltro": 20,
       "totalFinal": 1102,
       "paginasPendentesRetentativa": 0,
       "paginasPendentesExpiradas": 0
@@ -38,59 +38,6 @@
   },
   "total": 1102,
   "registros": [
-    {
-      "amparoLegal": {
-        "codigo": 1,
-        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
-        "nome": "Lei 14.133/2021, Art. 28, I"
-      },
-      "anoCompra": 2026,
-      "dataAberturaProposta": "2026-12-07T08:00:00",
-      "dataAtualizacao": "2026-12-07T17:00:34",
-      "dataAtualizacaoGlobal": "2026-12-07T17:01:08",
-      "dataEncerramentoProposta": "2026-12-20T17:00:00",
-      "dataInclusao": "2026-12-07T17:00:34",
-      "dataPublicacaoPncp": "2026-12-07T17:00:34",
-      "emendaParlamentar": null,
-      "fontesOrcamentarias": [],
-      "informacaoComplementar": "Embora a plataforma esteja configurada para exibir 4 (quatro) casas decimais, serão consideradas apenas 2 (duas) casas decimais, conforme estabelecido no Edital, tendo em vista que o sistema não está realizando corretamente a leitura e o processamento das casas decimais.",
-      "justificativaPresencial": null,
-      "linkProcessoEletronico": null,
-      "linkSistemaOrigem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50311",
-      "modalidadeId": 6,
-      "modalidadeNome": "Pregão - Eletrônico",
-      "modoDisputaId": 1,
-      "modoDisputaNome": "Aberto",
-      "numeroCompra": "061",
-      "numeroControlePNCP": "44660272000193-1-000352/2026",
-      "objetoCompra": "Locação de solução tecnológica educacional composta por dispositivos Chromebook, notebooks, estação móvel de recarga e armazenamento, licenças de gerenciamento Google Chrome Education Upgrade, solução de inteligência artificial, instalação, configuração, suporte técnico e demais serviços correlatos",
-      "orgaoEntidade": {
-        "cnpj": "44660272000193",
-        "esferaId": "M",
-        "poderId": "N",
-        "razaoSocial": "MUNICIPIO DE CORDEIROPOLIS"
-      },
-      "orgaoSubRogado": null,
-      "processo": "10283/2026",
-      "sequencialCompra": 352,
-      "situacaoCompraId": 1,
-      "situacaoCompraNome": "Divulgada no PNCP",
-      "srp": false,
-      "tipoInstrumentoConvocatorioCodigo": 1,
-      "tipoInstrumentoConvocatorioNome": "Edital",
-      "unidadeOrgao": {
-        "codigoIbge": "3512407",
-        "codigoUnidade": "94",
-        "municipioNome": "Cordeirópolis",
-        "nomeUnidade": "Prefeitura Municipal de Cordeirópolis - SP",
-        "ufNome": "São Paulo",
-        "ufSigla": "SP"
-      },
-      "unidadeSubRogada": null,
-      "usuarioNome": "AZ INFORMATICA LTDA",
-      "valorTotalEstimado": 1243489.68,
-      "valorTotalHomologado": null
-    },
     {
       "amparoLegal": {
         "codigo": 1,
@@ -51963,6 +51910,66 @@
       "linkProcessoEletronico": "https://www10.tjrj.jus.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=13643530",
       "usuarioNome": "Compras.gov.br",
       "valorTotalEstimado": 8909011.2,
+      "valorTotalHomologado": null,
+      "emendaParlamentar": null
+    },
+    {
+      "numeroControlePNCP": "27277041000186-1-000004/2026",
+      "sequencialCompra": 4,
+      "numeroCompra": "22A/2026- REPUBLICAÇÃO",
+      "anoCompra": 2026,
+      "processo": "1391/2026",
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "orgaoEntidade": {
+        "cnpj": "27277041000186",
+        "esferaId": "M",
+        "poderId": "E",
+        "razaoSocial": "FUNDO MUNICIPAL DE EDUCACAO FME"
+      },
+      "unidadeOrgao": {
+        "codigoIbge": "1712009",
+        "codigoUnidade": "289",
+        "municipioNome": "Lajeado",
+        "nomeUnidade": "FUNDO MUNICIPAL DE EDUCAÇÃO DE LAJEADO/TO",
+        "ufNome": "Tocantins",
+        "ufSigla": "TO"
+      },
+      "orgaoSubRogado": null,
+      "unidadeSubRogada": null,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "justificativaPresencial": null,
+      "modoDisputaId": 1,
+      "modoDisputaNome": "Aberto",
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "fontesOrcamentarias": [
+        {
+          "codigo": 2,
+          "nome": "Municipal",
+          "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-27T20:31:37"
+        }
+      ],
+      "objetoCompra": "O presente pregão tem por objeto, REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA OPERADORA DE SISTEMA DE CARTÕES PARA A PRESTAÇÃO DE SERVIÇOS DE ADMINISTRAÇÃO E GERENCIAMENTO DA AQUISIÇÃO DE COMBUSTÍVEIS (GASOLINA COMUM, ÓLEO DIESEL S10 E ÓLEO DIESEL S500), MEDIANTE SISTEMA INFORMATIZADO DE GESTÃO DE ABASTECIMENTO E REDE DE ESTABELECIMENTOS CREDENCIADOS, DESTINADOS A ATENDER ÀS DEMANDAS DO FUNDO MUNICIPAL DE EDUCAÇÃO DE LAJEADO – TO, COM FORNECIMENTO CONTÍNUO E FRACIONADO, PELO",
+      "informacaoComplementar": null,
+      "srp": true,
+      "dataAberturaProposta": "2026-12-27T21:00:00",
+      "dataEncerramentoProposta": "2027-01-13T07:30:00",
+      "dataPublicacaoPncp": "2026-12-27T20:31:37",
+      "dataInclusao": "2026-12-27T20:31:37",
+      "dataAtualizacao": "2026-12-27T20:31:37",
+      "dataAtualizacaoGlobal": "2026-12-27T20:36:44",
+      "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]J0H7SX4F12Dh1YDMbNxWOAYGcGZ6ZLc8pfaJgF72ARBeOSArYaySKz2pbTm6jX4xGdZPYSLpJONUOXRrVyg8EwmbdEetwO3YPyCIj5jI9xU=",
+      "linkProcessoEletronico": null,
+      "usuarioNome": "Bolsa Nacional De Compras - BNC",
+      "valorTotalEstimado": 717450,
       "valorTotalHomologado": null,
       "emendaParlamentar": null
     },
