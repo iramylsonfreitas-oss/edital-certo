@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-12-28T21:58:57.999Z",
+  "atualizadoEm": "2026-12-29T05:58:17.508Z",
   "status": "ok",
-  "mensagem": "Coleta concluída: 6 novas, 983 mantidas (989 no total), 121 removidas por prazo encerrado e 242 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "mensagem": "Coleta concluída: 5 novas, 986 mantidas (991 no total), 3 removidas por prazo encerrado e 374 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
-    "dataInicial": "20261225",
-    "dataFinal": "20261228",
+    "dataInicial": "20261226",
+    "dataFinal": "20261229",
     "tamanhoPagina": 50,
     "modalidades": [
       4,
@@ -14,9 +14,9 @@
       8
     ],
     "paginasPorModalidade": {
-      "4": 1,
-      "6": 5,
-      "8": 8
+      "4": 2,
+      "6": 7,
+      "8": 13
     },
     "tentativasPorChamada": 3,
     "timeoutSegundos": 30,
@@ -27,183 +27,17 @@
     "paginasPendentesExpiradas": 0,
     "paginasPendentesRetentativa": [],
     "contagens": {
-      "novas": 6,
-      "mantidas": 983,
-      "removidasPorPrazoEncerrado": 121,
-      "ignoradasPeloFiltro": 242,
-      "totalFinal": 989,
+      "novas": 5,
+      "mantidas": 986,
+      "removidasPorPrazoEncerrado": 3,
+      "ignoradasPeloFiltro": 374,
+      "totalFinal": 991,
       "paginasPendentesRetentativa": 0,
       "paginasPendentesExpiradas": 0
     }
   },
-  "total": 989,
+  "total": 991,
   "registros": [
-    {
-      "amparoLegal": {
-        "codigo": 1,
-        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
-        "nome": "Lei 14.133/2021, Art. 28, I"
-      },
-      "anoCompra": 2026,
-      "dataAberturaProposta": "2026-12-07T10:00:00",
-      "dataAtualizacao": "2026-12-07T09:56:28",
-      "dataAtualizacaoGlobal": "2026-12-07T09:56:28",
-      "dataEncerramentoProposta": "2026-12-21T23:59:00",
-      "dataInclusao": "2026-12-07T09:56:28",
-      "dataPublicacaoPncp": "2026-12-07T09:56:28",
-      "emendaParlamentar": null,
-      "fontesOrcamentarias": [],
-      "informacaoComplementar": null,
-      "justificativaPresencial": null,
-      "linkProcessoEletronico": null,
-      "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]VITTbhU4WODRODR/jPX_rQ6MPnva79KFa2jkDR3FLLc8MZNBQJJF/ypwl6_h2geR_FD9tqlgREQ2T0/xvg9wXxpgukp4qQEgB6C91_TbmOg=",
-      "modalidadeId": 6,
-      "modalidadeNome": "Pregão - Eletrônico",
-      "modoDisputaId": 3,
-      "modoDisputaNome": "Aberto-Fechado",
-      "numeroCompra": "024-2026PE",
-      "numeroControlePNCP": "13866843000117-1-000013/2026",
-      "objetoCompra": "Contratação de solução tecnológica para gestão tributária municipal, incluindo \r\ndisponibilização/licenciamento do sistema, implantação, parametrização, migração da \r\nbase histórica, treinamento, suporte, manutenção e integração com o software com \r\nserviços SaaS já contratado pelo Município de Itatim - BA.",
-      "orgaoEntidade": {
-        "cnpj": "13866843000117",
-        "esferaId": "M",
-        "poderId": "N",
-        "razaoSocial": "MUNICIPIO DE ITATIM"
-      },
-      "orgaoSubRogado": null,
-      "processo": "143/2026",
-      "sequencialCompra": 13,
-      "situacaoCompraId": 1,
-      "situacaoCompraNome": "Divulgada no PNCP",
-      "srp": false,
-      "tipoInstrumentoConvocatorioCodigo": 1,
-      "tipoInstrumentoConvocatorioNome": "Edital",
-      "unidadeOrgao": {
-        "codigoIbge": "2916856",
-        "codigoUnidade": "1",
-        "municipioNome": "Itatim",
-        "nomeUnidade": "PREFEITURA MUNICIPAL DE ITATIM - BA",
-        "ufNome": "Bahia",
-        "ufSigla": "BA"
-      },
-      "unidadeSubRogada": null,
-      "usuarioNome": "BLL Compras",
-      "valorTotalEstimado": 0,
-      "valorTotalHomologado": null
-    },
-    {
-      "amparoLegal": {
-        "codigo": 19,
-        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
-        "nome": "Lei 14.133/2021, Art. 75, II"
-      },
-      "anoCompra": 2026,
-      "dataAberturaProposta": "2026-12-16T15:40:00",
-      "dataAtualizacao": "2026-12-16T16:39:03",
-      "dataAtualizacaoGlobal": "2026-12-16T16:39:03",
-      "dataEncerramentoProposta": "2026-12-21T23:59:00",
-      "dataInclusao": "2026-12-16T16:39:03",
-      "dataPublicacaoPncp": "2026-12-16T16:39:03",
-      "emendaParlamentar": null,
-      "fontesOrcamentarias": [],
-      "informacaoComplementar": null,
-      "justificativaPresencial": null,
-      "linkProcessoEletronico": null,
-      "linkSistemaOrigem": null,
-      "modalidadeId": 8,
-      "modalidadeNome": "Dispensa",
-      "modoDisputaId": 4,
-      "modoDisputaNome": "Dispensa Com Disputa",
-      "numeroCompra": "044/2026-DL",
-      "numeroControlePNCP": "07384407000109-1-000172/2026",
-      "objetoCompra": "AQUISIÇÃO DE EQUIPAMENTOS DE INFORMÁTICA, ELETRÔNICOS, ÁUDIO E VÍDEO E MATERIAIS PERMANENTES, INCLUINDO COMPUTADORES DESKTOP COMPLETOS, MONITORES, IMPRESSORAS MULTIFUNCIONAIS, TELEVISORES, NOTEBOOKS, EQUIPAMENTOS DE SONORIZAÇÃO, TELEFONIA E MATERIAIS DE APOIO ADMINISTRATIVO, DESTINADOS A ATENDER ÀS NECESSIDADES OPERACIONAIS, ADMINISTRATIVAS E DE ATENDIMENTO AO PÚBLICO DOS SERVIÇOS VINCULADOS AO CADASTRO ÚNICO, VISANDO À MODERNIZAÇÃO DA ESTRUTURA TECNOLÓGICA, À MELHORIA DAS CONDIÇÕES DE TRABALHO E AO APRIMORAMENTO DA QUALIDADE DOS SERVIÇOS PRESTADOS À POPULAÇÃO POR MEIO DA SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL DO MUNICÍPIO DE PACAJUS/CE",
-      "orgaoEntidade": {
-        "cnpj": "07384407000109",
-        "esferaId": "M",
-        "poderId": "N",
-        "razaoSocial": "MUNICIPIO DE PACAJUS"
-      },
-      "orgaoSubRogado": null,
-      "processo": "044/2026-DL",
-      "sequencialCompra": 172,
-      "situacaoCompraId": 1,
-      "situacaoCompraNome": "Divulgada no PNCP",
-      "srp": false,
-      "tipoInstrumentoConvocatorioCodigo": 2,
-      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
-      "unidadeOrgao": {
-        "codigoIbge": "2309607",
-        "codigoUnidade": "14",
-        "municipioNome": "Pacajus",
-        "nomeUnidade": "SECRETARIA MUNICIPAL DE PROTEÇÃO SOCIAL ",
-        "ufNome": "Ceará",
-        "ufSigla": "CE"
-      },
-      "unidadeSubRogada": null,
-      "usuarioNome": "ASSESI BRASIL",
-      "valorTotalEstimado": 67866.67,
-      "valorTotalHomologado": null
-    },
-    {
-      "amparoLegal": {
-        "codigo": 19,
-        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
-        "nome": "Lei 14.133/2021, Art. 75, II"
-      },
-      "anoCompra": 2026,
-      "dataAberturaProposta": "2026-12-17T08:00:00",
-      "dataAtualizacao": "2026-12-17T19:18:08",
-      "dataAtualizacaoGlobal": "2026-12-17T19:18:08",
-      "dataEncerramentoProposta": "2026-12-21T23:59:00",
-      "dataInclusao": "2026-12-17T19:18:08",
-      "dataPublicacaoPncp": "2026-12-17T19:18:08",
-      "emendaParlamentar": null,
-      "fontesOrcamentarias": [
-        {
-          "codigo": 2,
-          "nome": "Municipal",
-          "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
-          "dataInclusao": "2026-12-17T19:18:08"
-        }
-      ],
-      "informacaoComplementar": "",
-      "justificativaPresencial": "",
-      "linkProcessoEletronico": null,
-      "linkSistemaOrigem": "",
-      "modalidadeId": 8,
-      "modalidadeNome": "Dispensa",
-      "modoDisputaId": 4,
-      "modoDisputaNome": "Dispensa Com Disputa",
-      "numeroCompra": "51",
-      "numeroControlePNCP": "01598123000139-1-000021/2026",
-      "objetoCompra": "Aquisição de materiais de consumo de Tecnologia da Informação para a Câmara Municipal de Registro.",
-      "orgaoEntidade": {
-        "cnpj": "01598123000139",
-        "esferaId": "M",
-        "poderId": "L",
-        "razaoSocial": "CAMARA MUNICIPAL DE REGISTRO"
-      },
-      "orgaoSubRogado": null,
-      "processo": "75/2026",
-      "sequencialCompra": 21,
-      "situacaoCompraId": 1,
-      "situacaoCompraNome": "Divulgada no PNCP",
-      "srp": false,
-      "tipoInstrumentoConvocatorioCodigo": 2,
-      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
-      "unidadeOrgao": {
-        "codigoIbge": "3542602",
-        "codigoUnidade": "1.2026",
-        "municipioNome": "Registro",
-        "nomeUnidade": "CÂMARA MUNICIPAL DE REGISTRO",
-        "ufNome": "São Paulo",
-        "ufSigla": "SP"
-      },
-      "unidadeSubRogada": null,
-      "usuarioNome": "GCASPP CONSULTORIA CONTABIL E SISTEMAS LTDA",
-      "valorTotalEstimado": 13543.68,
-      "valorTotalHomologado": null
-    },
     {
       "amparoLegal": {
         "codigo": 1,
@@ -26400,6 +26234,66 @@
       "emendaParlamentar": null
     },
     {
+      "numeroControlePNCP": "24416174000106-1-000114/2026",
+      "sequencialCompra": 114,
+      "numeroCompra": "585",
+      "anoCompra": 2026,
+      "processo": "23082.032970/2026-54",
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "orgaoEntidade": {
+        "cnpj": "24416174000106",
+        "esferaId": "F",
+        "poderId": "E",
+        "razaoSocial": "UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO"
+      },
+      "unidadeOrgao": {
+        "codigoIbge": "2611606",
+        "codigoUnidade": "153165",
+        "municipioNome": "Recife",
+        "nomeUnidade": "UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO",
+        "ufNome": "Pernambuco",
+        "ufSigla": "PE"
+      },
+      "orgaoSubRogado": null,
+      "unidadeSubRogada": null,
+      "tipoInstrumentoConvocatorioCodigo": 2,
+      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+      "modalidadeId": 8,
+      "modalidadeNome": "Dispensa",
+      "justificativaPresencial": null,
+      "modoDisputaId": 4,
+      "modoDisputaNome": "Dispensa Com Disputa",
+      "amparoLegal": {
+        "codigo": 19,
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II"
+      },
+      "fontesOrcamentarias": [
+        {
+          "codigo": 4,
+          "nome": "Federal",
+          "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-28T11:59:26"
+        }
+      ],
+      "objetoCompra": "Aquisição de nobreaks on-line de dupla conversão de 3.000 VA, para proteção dos equipamentos de rede instalados nos racks da UFRPE, sem instalação pela contratada, nos termos da tabela abaixo, conforme condições e exigências estabelecidas neste instrumento.",
+      "informacaoComplementar": null,
+      "srp": false,
+      "dataAberturaProposta": "2026-12-28T15:00:00",
+      "dataEncerramentoProposta": "2026-12-31T08:00:00",
+      "dataPublicacaoPncp": "2026-12-28T11:59:26",
+      "dataInclusao": "2026-12-28T11:59:26",
+      "dataAtualizacao": "2026-12-28T12:51:07",
+      "dataAtualizacaoGlobal": "2026-12-28T12:51:07",
+      "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15316506005852026",
+      "linkProcessoEletronico": "https://sigs.ufrpe.br/public/jsp/processos/processo_detalhado.jsf?id=431434",
+      "usuarioNome": "Compras.gov.br",
+      "valorTotalEstimado": 62788.95,
+      "valorTotalHomologado": null,
+      "emendaParlamentar": null
+    },
+    {
       "numeroControlePNCP": "16695025000197-1-001576/2026",
       "sequencialCompra": 1576,
       "numeroCompra": "94",
@@ -34061,6 +33955,59 @@
       "linkProcessoEletronico": null,
       "usuarioNome": "Betha Sistemas",
       "valorTotalEstimado": 4234309.83,
+      "valorTotalHomologado": null,
+      "emendaParlamentar": null
+    },
+    {
+      "numeroControlePNCP": "45226214000119-1-000571/2026",
+      "sequencialCompra": 571,
+      "numeroCompra": "246",
+      "anoCompra": 2026,
+      "processo": "23326/2026",
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "orgaoEntidade": {
+        "cnpj": "45226214000119",
+        "esferaId": "M",
+        "poderId": "N",
+        "razaoSocial": "MUNICIPIO DE PINDAMONHANGABA"
+      },
+      "unidadeOrgao": {
+        "codigoIbge": "3538006",
+        "codigoUnidade": "23557",
+        "municipioNome": "Pindamonhangaba",
+        "nomeUnidade": "PR 16",
+        "ufNome": "São Paulo",
+        "ufSigla": "SP"
+      },
+      "orgaoSubRogado": null,
+      "unidadeSubRogada": null,
+      "tipoInstrumentoConvocatorioCodigo": 2,
+      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+      "modalidadeId": 8,
+      "modalidadeNome": "Dispensa",
+      "justificativaPresencial": null,
+      "modoDisputaId": 4,
+      "modoDisputaNome": "Dispensa Com Disputa",
+      "amparoLegal": {
+        "codigo": 19,
+        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+        "nome": "Lei 14.133/2021, Art. 75, II"
+      },
+      "fontesOrcamentarias": [],
+      "objetoCompra": "Aquisição de materiais de tecnologia da informação e comunicação em atendimento ao objeto da Emenda Impositiva nº 108 e ao Prêmio Excelência\nEducacional, para atender às unidades contempladas da Rede Municipal de Ensino de Pindamonhangaba/SP, conforme condições, quantidades e\nespecificações estabelecidas neste Termo de Referência.\n",
+      "informacaoComplementar": "",
+      "srp": false,
+      "dataAberturaProposta": "2026-12-30T08:00:00",
+      "dataEncerramentoProposta": "2027-01-07T08:00:00",
+      "dataPublicacaoPncp": "2026-12-28T11:01:49",
+      "dataInclusao": "2026-12-28T11:01:49",
+      "dataAtualizacao": "2026-12-28T11:01:49",
+      "dataAtualizacaoGlobal": "2026-12-28T11:01:49",
+      "linkSistemaOrigem": "https://app2.licitardigital.com.br/pesquisa/122820",
+      "linkProcessoEletronico": null,
+      "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
+      "valorTotalEstimado": 28500,
       "valorTotalHomologado": null,
       "emendaParlamentar": null
     },
@@ -46678,6 +46625,66 @@
       "emendaParlamentar": null
     },
     {
+      "numeroControlePNCP": "88659313000105-1-000197/2026",
+      "sequencialCompra": 197,
+      "numeroCompra": "67",
+      "anoCompra": 2026,
+      "processo": "26/8070-0003069-4",
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "orgaoEntidade": {
+        "cnpj": "88659313000105",
+        "esferaId": "M",
+        "poderId": "E",
+        "razaoSocial": "SERVICO AUTONOMO MUNICIPAL DE AGUA E ESGOTO"
+      },
+      "unidadeOrgao": {
+        "codigoIbge": "4305108",
+        "codigoUnidade": "928576",
+        "municipioNome": "Caxias do Sul",
+        "nomeUnidade": "SERVIÇO AUTONOMO MUNICIPAL DE AGUA E ESGOTO",
+        "ufNome": "Rio Grande do Sul",
+        "ufSigla": "RS"
+      },
+      "orgaoSubRogado": null,
+      "unidadeSubRogada": null,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "justificativaPresencial": null,
+      "modoDisputaId": 1,
+      "modoDisputaNome": "Aberto",
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "fontesOrcamentarias": [
+        {
+          "codigo": 2,
+          "nome": "Municipal",
+          "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-28T11:04:38"
+        }
+      ],
+      "objetoCompra": "Aquisição de baterias estacionárias para Nobreaks, conforme Termo de Referência Anexo I.",
+      "informacaoComplementar": "Havendo divergência entre as especificações do objeto constante no sistema Portal de Compras do Governo Federal, relativamente aos códigos CATMAT, e as que constam neste Edital e seus Anexos, prevalecem, sempre, as especificações constantes do Edital.",
+      "srp": false,
+      "dataAberturaProposta": "2026-12-29T08:00:00",
+      "dataEncerramentoProposta": "2027-01-13T09:00:00",
+      "dataPublicacaoPncp": "2026-12-28T11:04:37",
+      "dataInclusao": "2026-12-28T11:04:37",
+      "dataAtualizacao": "2026-12-28T11:04:37",
+      "dataAtualizacaoGlobal": "2026-12-28T11:05:40",
+      "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92857605000672026",
+      "linkProcessoEletronico": "https://secweb.procergs.com.br/pra-aj4/mod-processo/processoAdministrativo-form.xhtml?id=6668573",
+      "usuarioNome": "Compras.gov.br",
+      "valorTotalEstimado": 225678.09,
+      "valorTotalHomologado": null,
+      "emendaParlamentar": null
+    },
+    {
       "amparoLegal": {
         "codigo": 1,
         "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
@@ -48691,6 +48698,78 @@
       "emendaParlamentar": null
     },
     {
+      "numeroControlePNCP": "01067479000146-1-000011/2027",
+      "sequencialCompra": 11,
+      "numeroCompra": "9",
+      "anoCompra": 2027,
+      "processo": "01123.00014996/2026-27",
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "orgaoEntidade": {
+        "cnpj": "01067479000146",
+        "esferaId": "M",
+        "poderId": "N",
+        "razaoSocial": "MUNICIPIO DE ANAPOLIS"
+      },
+      "unidadeOrgao": {
+        "codigoIbge": "5201108",
+        "codigoUnidade": "989221",
+        "municipioNome": "Anápolis",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE ANAPOLIS - GO",
+        "ufNome": "Goiás",
+        "ufSigla": "GO"
+      },
+      "orgaoSubRogado": null,
+      "unidadeSubRogada": null,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "justificativaPresencial": null,
+      "modoDisputaId": 1,
+      "modoDisputaNome": "Aberto",
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "fontesOrcamentarias": [
+        {
+          "codigo": 2,
+          "nome": "Municipal",
+          "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-28T11:17:46"
+        },
+        {
+          "codigo": 3,
+          "nome": "Estadual",
+          "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-28T11:17:46"
+        },
+        {
+          "codigo": 4,
+          "nome": "Federal",
+          "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+          "dataInclusao": "2026-12-28T11:17:46"
+        }
+      ],
+      "objetoCompra": "Contratação de empresa especializada na prestação de serviços continuados de licenciamento (locação – licença de uso) de software de gestão pública, caracterizado como sistema estruturante de tecnologia da informação destinado à operação continuada das atividades de orçamento, administração financeira, contabilidade, pessoal e demais funções auxiliares comuns à Administração, em plataforma única, integrada, sistêmica e modular, operando em ambiente\n100% web, compreendendo implantação, migração e conversão de dados, parametrização, suporte técnico, manutenção (corretiva, preventiva, adaptativa, evolutiva e legal), atualizações e treinamento.",
+      "informacaoComplementar": null,
+      "srp": false,
+      "dataAberturaProposta": "2026-12-28T12:00:00",
+      "dataEncerramentoProposta": "2027-01-14T09:00:00",
+      "dataPublicacaoPncp": "2026-12-28T11:17:45",
+      "dataInclusao": "2026-12-28T11:17:45",
+      "dataAtualizacao": "2026-12-28T11:17:45",
+      "dataAtualizacaoGlobal": "2026-12-28T11:18:47",
+      "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98922105000092027",
+      "linkProcessoEletronico": "https://sei.anapolis.go.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedimento_controlar&id_procedimento=2767104&infra_sistema=100000100&infra_unidade_atual=110001001&infra_hash=7e8a254b2ca502ffc9c78e2673ceaf50cb8122461aba1e5ef7402170a9359a8d",
+      "usuarioNome": "Compras.gov.br",
+      "valorTotalEstimado": 4587521.97,
+      "valorTotalHomologado": null,
+      "emendaParlamentar": null
+    },
+    {
       "amparoLegal": {
         "codigo": 1,
         "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
@@ -50637,6 +50716,59 @@
       "linkProcessoEletronico": null,
       "usuarioNome": "Licitar Digital - Plataforma de Licitações Online",
       "valorTotalEstimado": 1074069.6,
+      "valorTotalHomologado": null,
+      "emendaParlamentar": null
+    },
+    {
+      "numeroControlePNCP": "01612771000100-1-000090/2026",
+      "sequencialCompra": 90,
+      "numeroCompra": "00030",
+      "anoCompra": 2026,
+      "processo": "261214PE00030",
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "orgaoEntidade": {
+        "cnpj": "01612771000100",
+        "esferaId": "M",
+        "poderId": "N",
+        "razaoSocial": "MUNICIPIO DE SERTAOZINHO"
+      },
+      "unidadeOrgao": {
+        "codigoIbge": "2515930",
+        "codigoUnidade": "1",
+        "municipioNome": "Sertãozinho",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE SERTÃOZINHO",
+        "ufNome": "Paraíba",
+        "ufSigla": "PB"
+      },
+      "orgaoSubRogado": null,
+      "unidadeSubRogada": null,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "justificativaPresencial": null,
+      "modoDisputaId": 1,
+      "modoDisputaNome": "Aberto",
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "fontesOrcamentarias": [],
+      "objetoCompra": "Aquisições parceladas de medicamentos diversos de A a Z, utilizando o banco de dados da CMED ( lista de preços máximos permitidos para a venda de medicamentos disponibilizada ) através do site: http://antigo.anvisa.gov.br/en_US/listas-de-precos, para aten",
+      "informacaoComplementar": null,
+      "srp": false,
+      "dataAberturaProposta": "2026-12-29T00:00:00",
+      "dataEncerramentoProposta": "2027-01-18T08:29:00",
+      "dataPublicacaoPncp": "2026-12-28T11:17:39",
+      "dataInclusao": "2026-12-28T11:17:39",
+      "dataAtualizacao": "2026-12-28T11:17:39",
+      "dataAtualizacaoGlobal": "2026-12-28T11:17:39",
+      "linkSistemaOrigem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]Ymra/DSfp_c4UyElcN4hNLbu6PGD611NEKRbsEqRxFFsPqtckHQ5rA_cwHTX/6OgFPThIyuvvsT8ntCUx8MQ885MnM4CqGllKvGjGQEwoW4=",
+      "linkProcessoEletronico": null,
+      "usuarioNome": "Bolsa Nacional De Compras - BNC",
+      "valorTotalEstimado": 692500,
       "valorTotalHomologado": null,
       "emendaParlamentar": null
     },
