@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-12-31T13:54:58.573Z",
+  "atualizadoEm": "2026-12-31T21:12:17.520Z",
   "status": "ok",
-  "mensagem": "Coleta concluída: 8 novas, 883 mantidas (891 no total), 12 removidas por prazo encerrado e 2207 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "mensagem": "Coleta concluída: 1 novas, 888 mantidas (889 no total), 3 removidas por prazo encerrado e 1916 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
@@ -14,9 +14,9 @@
       8
     ],
     "paginasPorModalidade": {
-      "4": 7,
-      "6": 44,
-      "8": 75
+      "4": 8,
+      "6": 45,
+      "8": 79
     },
     "tentativasPorChamada": 3,
     "timeoutSegundos": 30,
@@ -27,183 +27,17 @@
     "paginasPendentesExpiradas": 0,
     "paginasPendentesRetentativa": [],
     "contagens": {
-      "novas": 8,
-      "mantidas": 883,
-      "removidasPorPrazoEncerrado": 12,
-      "ignoradasPeloFiltro": 2207,
-      "totalFinal": 891,
+      "novas": 1,
+      "mantidas": 888,
+      "removidasPorPrazoEncerrado": 3,
+      "ignoradasPeloFiltro": 1916,
+      "totalFinal": 889,
       "paginasPendentesRetentativa": 0,
       "paginasPendentesExpiradas": 0
     }
   },
-  "total": 891,
+  "total": 889,
   "registros": [
-    {
-      "numeroControlePNCP": "08641589000119-1-000015/2026",
-      "sequencialCompra": 15,
-      "numeroCompra": "16",
-      "anoCompra": 2026,
-      "processo": "16/2026",
-      "situacaoCompraId": 1,
-      "situacaoCompraNome": "Divulgada no PNCP",
-      "orgaoEntidade": {
-        "cnpj": "08641589000119",
-        "esferaId": "F",
-        "poderId": "E",
-        "razaoSocial": "CONSELHO REGIONAL DE NUTRICIONISTAS DA 9A. REGIAO"
-      },
-      "unidadeOrgao": {
-        "codigoIbge": "3106200",
-        "codigoUnidade": "926143",
-        "municipioNome": "Belo Horizonte",
-        "nomeUnidade": "CONSELHO REGIONAL DE NUTRICIONISTAS DA 9ª RG",
-        "ufNome": "Minas Gerais",
-        "ufSigla": "MG"
-      },
-      "orgaoSubRogado": null,
-      "unidadeSubRogada": null,
-      "tipoInstrumentoConvocatorioCodigo": 2,
-      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
-      "modalidadeId": 8,
-      "modalidadeNome": "Dispensa",
-      "justificativaPresencial": null,
-      "modoDisputaId": 4,
-      "modoDisputaNome": "Dispensa Com Disputa",
-      "amparoLegal": {
-        "codigo": 19,
-        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
-        "nome": "Lei 14.133/2021, Art. 75, II"
-      },
-      "fontesOrcamentarias": [
-        {
-          "codigo": 4,
-          "nome": "Federal",
-          "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
-          "dataInclusao": "2026-12-21T10:49:29"
-        }
-      ],
-      "objetoCompra": "O objeto do presente Termo de Referência é a aquisição de equipamentos eletrônicos, dispositivos móveis e computador desktop, sob o regime de fornecimento por compra com entrega integral, conforme especificações, quantitativos e exigências contidas neste instrumento, visando suprir as necessidades operacionais da Assessoria de Comunicação e da estrutura administrativa do Conselho Regional de Nutrição da 9ª Região (CRN-9)",
-      "informacaoComplementar": null,
-      "srp": false,
-      "dataAberturaProposta": "2026-12-21T13:00:00",
-      "dataEncerramentoProposta": "2026-12-24T11:00:00",
-      "dataPublicacaoPncp": "2026-12-21T10:49:28",
-      "dataInclusao": "2026-12-21T10:49:28",
-      "dataAtualizacao": "2026-12-21T10:49:28",
-      "dataAtualizacaoGlobal": "2026-12-21T10:50:29",
-      "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92614306000162026",
-      "linkProcessoEletronico": null,
-      "usuarioNome": "Compras.gov.br",
-      "valorTotalEstimado": 21195.68,
-      "valorTotalHomologado": null,
-      "emendaParlamentar": null
-    },
-    {
-      "amparoLegal": {
-        "codigo": 19,
-        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
-        "nome": "Lei 14.133/2021, Art. 75, II"
-      },
-      "anoCompra": 2026,
-      "dataAberturaProposta": "2026-12-21T08:00:00",
-      "dataAtualizacao": "2026-12-18T16:06:33",
-      "dataAtualizacaoGlobal": "2026-12-18T16:06:34",
-      "dataEncerramentoProposta": "2026-12-24T14:00:00",
-      "dataInclusao": "2026-12-18T16:06:33",
-      "dataPublicacaoPncp": "2026-12-18T16:06:33",
-      "emendaParlamentar": null,
-      "fontesOrcamentarias": [],
-      "informacaoComplementar": "",
-      "justificativaPresencial": null,
-      "linkProcessoEletronico": null,
-      "linkSistemaOrigem": null,
-      "modalidadeId": 8,
-      "modalidadeNome": "Dispensa",
-      "modoDisputaId": 4,
-      "modoDisputaNome": "Dispensa Com Disputa",
-      "numeroCompra": "17",
-      "numeroControlePNCP": "77778819000109-1-000043/2026",
-      "objetoCompra": "Aquisição de 18 (dezoito) licenças de uso de recursos em nuvem dos serviços Microsoft 365 Business Standard pelo período de 12 (doze) meses.\n",
-      "orgaoEntidade": {
-        "cnpj": "77778819000109",
-        "esferaId": "M",
-        "poderId": "L",
-        "razaoSocial": "IRATI CAMARA DE VEREADORES"
-      },
-      "orgaoSubRogado": null,
-      "processo": "42",
-      "sequencialCompra": 43,
-      "situacaoCompraId": 1,
-      "situacaoCompraNome": "Divulgada no PNCP",
-      "srp": false,
-      "tipoInstrumentoConvocatorioCodigo": 2,
-      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
-      "unidadeOrgao": {
-        "codigoIbge": "4110706",
-        "codigoUnidade": "77778819000109",
-        "municipioNome": "Irati",
-        "nomeUnidade": "Unidade administrativa",
-        "ufNome": "Paraná",
-        "ufSigla": "PR"
-      },
-      "unidadeSubRogada": null,
-      "usuarioNome": "Elotech Gestão Pública Ltda",
-      "valorTotalEstimado": 13348.8,
-      "valorTotalHomologado": null
-    },
-    {
-      "numeroControlePNCP": "07954480000179-1-028248/2026",
-      "sequencialCompra": 28248,
-      "numeroCompra": "202637111",
-      "anoCompra": 2026,
-      "processo": "13001048424202634",
-      "situacaoCompraId": 1,
-      "situacaoCompraNome": "Divulgada no PNCP",
-      "orgaoEntidade": {
-        "cnpj": "07954480000179",
-        "esferaId": "E",
-        "poderId": "N",
-        "razaoSocial": "ESTADO DO CEARA"
-      },
-      "unidadeOrgao": {
-        "codigoIbge": "2304400",
-        "codigoUnidade": "130201",
-        "municipioNome": "Fortaleza",
-        "nomeUnidade": "FUNDO DE MODERNIZAÇÃO E REAPARELHAMENTO DA PGE",
-        "ufNome": "Ceará",
-        "ufSigla": "CE"
-      },
-      "orgaoSubRogado": null,
-      "unidadeSubRogada": null,
-      "tipoInstrumentoConvocatorioCodigo": 2,
-      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
-      "modalidadeId": 8,
-      "modalidadeNome": "Dispensa",
-      "justificativaPresencial": "Forma de aquisição não presencial",
-      "modoDisputaId": 4,
-      "modoDisputaNome": "Dispensa Com Disputa",
-      "amparoLegal": {
-        "codigo": 19,
-        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
-        "nome": "Lei 14.133/2021, Art. 75, II"
-      },
-      "fontesOrcamentarias": [],
-      "objetoCompra": " O presente Termo de Referência tem por objeto a contratação de licenças de uso de software (Canva e Jira), destinados ao atendimento das necessidades da Procuradoria-Geral do Estado do Ceará – PGE.",
-      "informacaoComplementar": "Necessidades da Procuradoria-Geral do Estado - PGE.",
-      "srp": false,
-      "dataAberturaProposta": "2026-12-21T16:00:00",
-      "dataEncerramentoProposta": "2026-12-24T16:00:00",
-      "dataPublicacaoPncp": "2026-12-21T15:58:31",
-      "dataInclusao": "2026-12-21T15:58:31",
-      "dataAtualizacao": "2026-12-21T15:58:31",
-      "dataAtualizacaoGlobal": "2026-12-21T15:58:32",
-      "linkSistemaOrigem": null,
-      "linkProcessoEletronico": null,
-      "usuarioNome": "Secretaria do Planejamento e Gestão do Ceará",
-      "valorTotalEstimado": 60009.9,
-      "valorTotalHomologado": null,
-      "emendaParlamentar": null
-    },
     {
       "amparoLegal": {
         "codigo": 19,
@@ -29961,6 +29795,59 @@
       "usuarioNome": "Compras.gov.br",
       "valorTotalEstimado": 108822.13,
       "valorTotalHomologado": null
+    },
+    {
+      "numeroControlePNCP": "04628608000116-1-000050/2026",
+      "sequencialCompra": 50,
+      "numeroCompra": "0017.",
+      "anoCompra": 2026,
+      "processo": "143/2026",
+      "situacaoCompraId": 1,
+      "situacaoCompraNome": "Divulgada no PNCP",
+      "orgaoEntidade": {
+        "cnpj": "04628608000116",
+        "esferaId": "M",
+        "poderId": "N",
+        "razaoSocial": "MUNICIPIO DE TONANTINS"
+      },
+      "unidadeOrgao": {
+        "codigoIbge": "1304237",
+        "codigoUnidade": "989851",
+        "municipioNome": "Tonantins",
+        "nomeUnidade": "PREFEITURA MUNICIPAL DE TONANTINS - AM",
+        "ufNome": "Amazonas",
+        "ufSigla": "AM"
+      },
+      "orgaoSubRogado": null,
+      "unidadeSubRogada": null,
+      "tipoInstrumentoConvocatorioCodigo": 1,
+      "tipoInstrumentoConvocatorioNome": "Edital",
+      "modalidadeId": 6,
+      "modalidadeNome": "Pregão - Eletrônico",
+      "justificativaPresencial": null,
+      "modoDisputaId": 6,
+      "modoDisputaNome": "Fechado-Aberto",
+      "amparoLegal": {
+        "codigo": 1,
+        "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+        "nome": "Lei 14.133/2021, Art. 28, I"
+      },
+      "fontesOrcamentarias": [],
+      "objetoCompra": " aquisição de materiais, equipamentos e suprimentos de informática, para atender às necessidades da Secretaria Municipal de Administração e demais Secretarias do Município de Tonantins/AM.",
+      "informacaoComplementar": "",
+      "srp": true,
+      "dataAberturaProposta": "2026-12-24T10:00:00",
+      "dataEncerramentoProposta": "2027-01-11T12:00:00",
+      "dataPublicacaoPncp": "2026-12-31T11:10:03",
+      "dataInclusao": "2026-12-31T11:10:03",
+      "dataAtualizacao": "2026-12-31T11:10:03",
+      "dataAtualizacaoGlobal": "2026-12-31T11:10:04",
+      "linkSistemaOrigem": "http://www.licitatonantins.com.br",
+      "linkProcessoEletronico": null,
+      "usuarioNome": "BR Conectado",
+      "valorTotalEstimado": 0,
+      "valorTotalHomologado": null,
+      "emendaParlamentar": null
     },
     {
       "amparoLegal": {
