@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2027-01-01T05:27:22.746Z",
+  "atualizadoEm": "2027-01-01T14:31:18.105Z",
   "status": "ok",
-  "mensagem": "Coleta concluída: 0 novas, 887 mantidas (887 no total), 2 removidas por prazo encerrado e 1881 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "mensagem": "Coleta concluída: 0 novas, 886 mantidas (886 no total), 1 removidas por prazo encerrado e 1508 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
@@ -28,76 +28,16 @@
     "paginasPendentesRetentativa": [],
     "contagens": {
       "novas": 0,
-      "mantidas": 887,
-      "removidasPorPrazoEncerrado": 2,
-      "ignoradasPeloFiltro": 1881,
-      "totalFinal": 887,
+      "mantidas": 886,
+      "removidasPorPrazoEncerrado": 1,
+      "ignoradasPeloFiltro": 1508,
+      "totalFinal": 886,
       "paginasPendentesRetentativa": 0,
       "paginasPendentesExpiradas": 0
     }
   },
-  "total": 887,
+  "total": 886,
   "registros": [
-    {
-      "amparoLegal": {
-        "codigo": 19,
-        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
-        "nome": "Lei 14.133/2021, Art. 75, II"
-      },
-      "anoCompra": 2026,
-      "dataAberturaProposta": "2026-12-14T08:00:00",
-      "dataAtualizacao": "2026-12-11T14:49:23",
-      "dataAtualizacaoGlobal": "2026-12-11T14:49:23",
-      "dataEncerramentoProposta": "2026-12-25T08:45:00",
-      "dataInclusao": "2026-12-11T14:49:23",
-      "dataPublicacaoPncp": "2026-12-11T14:49:23",
-      "emendaParlamentar": null,
-      "fontesOrcamentarias": [
-        {
-          "codigo": 4,
-          "nome": "Federal",
-          "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
-          "dataInclusao": "2026-12-11T14:49:23"
-        }
-      ],
-      "informacaoComplementar": null,
-      "justificativaPresencial": null,
-      "linkProcessoEletronico": null,
-      "linkSistemaOrigem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]Gx7xDx59Q977HeonMpP_Cj_9dwgWzeo42fZenThro_A3YEMs_AWnJL9qb6BP3fjG_0T8QJkpNQZB7V4OM7NRLJUn8yRmLH8bR1o1qMEu01s=",
-      "modalidadeId": 8,
-      "modalidadeNome": "Dispensa",
-      "modoDisputaId": 4,
-      "modoDisputaNome": "Dispensa Com Disputa",
-      "numeroCompra": "21",
-      "numeroControlePNCP": "46603395000118-1-000073/2026",
-      "objetoCompra": "Aquisição de materiais permanentes, compreendendo cadeiras de escritório, computadores e impressoras, destinados às Unidades Básicas de Saúde do Município de São Francisco/SP, visando à melhoria da infraestrutura física, administrativa e operacional dos serviços de saúde, com recursos provenientes de transferência federal, conforme disponibilidade orçamentária.",
-      "orgaoEntidade": {
-        "cnpj": "46603395000118",
-        "esferaId": "M",
-        "poderId": "N",
-        "razaoSocial": "MUNICIPIO DE SAO FRANCISCO"
-      },
-      "orgaoSubRogado": null,
-      "processo": "72/2026",
-      "sequencialCompra": 73,
-      "situacaoCompraId": 1,
-      "situacaoCompraNome": "Divulgada no PNCP",
-      "srp": false,
-      "tipoInstrumentoConvocatorioCodigo": 2,
-      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
-      "unidadeOrgao": {
-        "codigoIbge": "3549003",
-        "codigoUnidade": "2",
-        "municipioNome": "São Francisco",
-        "nomeUnidade": "PREFEITURA MUNICIPAL DE SAO FRANCISCO",
-        "ufNome": "São Paulo",
-        "ufSigla": "SP"
-      },
-      "unidadeSubRogada": null,
-      "usuarioNome": "BLL Compras",
-      "valorTotalEstimado": 41114.27,
-      "valorTotalHomologado": null
-    },
     {
       "amparoLegal": {
         "codigo": 1,
