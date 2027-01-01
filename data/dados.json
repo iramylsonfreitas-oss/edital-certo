@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-12-31T21:12:17.520Z",
+  "atualizadoEm": "2027-01-01T05:27:22.746Z",
   "status": "ok",
-  "mensagem": "Coleta concluída: 1 novas, 888 mantidas (889 no total), 3 removidas por prazo encerrado e 1916 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "mensagem": "Coleta concluída: 0 novas, 887 mantidas (887 no total), 2 removidas por prazo encerrado e 1881 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
-    "dataInicial": "20261228",
-    "dataFinal": "20261231",
+    "dataInicial": "20261229",
+    "dataFinal": "20270101",
     "tamanhoPagina": 50,
     "modalidades": [
       4,
@@ -14,9 +14,9 @@
       8
     ],
     "paginasPorModalidade": {
-      "4": 8,
-      "6": 45,
-      "8": 79
+      "4": 6,
+      "6": 35,
+      "8": 58
     },
     "tentativasPorChamada": 3,
     "timeoutSegundos": 30,
@@ -27,130 +27,17 @@
     "paginasPendentesExpiradas": 0,
     "paginasPendentesRetentativa": [],
     "contagens": {
-      "novas": 1,
-      "mantidas": 888,
-      "removidasPorPrazoEncerrado": 3,
-      "ignoradasPeloFiltro": 1916,
-      "totalFinal": 889,
+      "novas": 0,
+      "mantidas": 887,
+      "removidasPorPrazoEncerrado": 2,
+      "ignoradasPeloFiltro": 1881,
+      "totalFinal": 887,
       "paginasPendentesRetentativa": 0,
       "paginasPendentesExpiradas": 0
     }
   },
-  "total": 889,
+  "total": 887,
   "registros": [
-    {
-      "amparoLegal": {
-        "codigo": 19,
-        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
-        "nome": "Lei 14.133/2021, Art. 75, II"
-      },
-      "anoCompra": 2026,
-      "dataAberturaProposta": "2026-12-18T23:59:00",
-      "dataAtualizacao": "2026-12-18T11:04:54",
-      "dataAtualizacaoGlobal": "2026-12-18T11:04:54",
-      "dataEncerramentoProposta": "2026-12-24T23:59:00",
-      "dataInclusao": "2026-12-18T11:04:54",
-      "dataPublicacaoPncp": "2026-12-18T11:04:54",
-      "emendaParlamentar": null,
-      "fontesOrcamentarias": [],
-      "informacaoComplementar": null,
-      "justificativaPresencial": "Modalidade presencial escolhida por critérios de oportunidade e conveniência",
-      "linkProcessoEletronico": null,
-      "linkSistemaOrigem": null,
-      "modalidadeId": 8,
-      "modalidadeNome": "Dispensa",
-      "modoDisputaId": 4,
-      "modoDisputaNome": "Dispensa Com Disputa",
-      "numeroCompra": "DD/2026.224-SEMDE-GURUPI-TO",
-      "numeroControlePNCP": "17718507000188-1-000010/2026",
-      "objetoCompra": "AQUISICAO DE SONOMETRO DIGITAL E COMPUTADORES.",
-      "orgaoEntidade": {
-        "cnpj": "17718507000188",
-        "esferaId": "M",
-        "poderId": "E",
-        "razaoSocial": "SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONOMICO E MEIO AMBIENTE"
-      },
-      "orgaoSubRogado": null,
-      "processo": "DD/2026.224-SEMDE-GURUPI-TO",
-      "sequencialCompra": 10,
-      "situacaoCompraId": 1,
-      "situacaoCompraNome": "Divulgada no PNCP",
-      "srp": false,
-      "tipoInstrumentoConvocatorioCodigo": 2,
-      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
-      "unidadeOrgao": {
-        "codigoIbge": "1709500",
-        "codigoUnidade": "2300",
-        "municipioNome": "Gurupi",
-        "nomeUnidade": "SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONOMICO E MEIO AMBIENTE",
-        "ufNome": "Tocantins",
-        "ufSigla": "TO"
-      },
-      "unidadeSubRogada": null,
-      "usuarioNome": "KP SISTEMAS DE INFORMACAO PARA GESTAO PUBLICA MUNICIPAL LTDA",
-      "valorTotalEstimado": 48197.25,
-      "valorTotalHomologado": null
-    },
-    {
-      "numeroControlePNCP": "45253346000130-1-000009/2026",
-      "sequencialCompra": 9,
-      "numeroCompra": "003",
-      "anoCompra": 2026,
-      "processo": "12/2026",
-      "situacaoCompraId": 1,
-      "situacaoCompraNome": "Divulgada no PNCP",
-      "orgaoEntidade": {
-        "cnpj": "45253346000130",
-        "esferaId": "M",
-        "poderId": "E",
-        "razaoSocial": "AUTARQUIA MUNICIPAL DE TRANSITO TRANSPORTES DE PORTO SEGURO  (AUTRANT)"
-      },
-      "unidadeOrgao": {
-        "codigoIbge": "2925303",
-        "codigoUnidade": "001",
-        "municipioNome": "Porto Seguro",
-        "nomeUnidade": "PORTRAN - AUTARQUIA MUNICIPAL DE TRÂNSITO TRANSPORTES DE PORTO SEGURO",
-        "ufNome": "Bahia",
-        "ufSigla": "BA"
-      },
-      "orgaoSubRogado": null,
-      "unidadeSubRogada": null,
-      "tipoInstrumentoConvocatorioCodigo": 2,
-      "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
-      "modalidadeId": 8,
-      "modalidadeNome": "Dispensa",
-      "justificativaPresencial": null,
-      "modoDisputaId": 4,
-      "modoDisputaNome": "Dispensa Com Disputa",
-      "amparoLegal": {
-        "codigo": 19,
-        "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
-        "nome": "Lei 14.133/2021, Art. 75, II"
-      },
-      "fontesOrcamentarias": [
-        {
-          "codigo": 2,
-          "nome": "Municipal",
-          "descricao": "Recurso orçamentário municipal disponível e devidamente vinculado à despesa que será realizada.",
-          "dataInclusao": "2026-12-21T21:47:13"
-        }
-      ],
-      "objetoCompra": "Contratação de empresa especializada para prestação de serviços de licenciamento de uso de software de imprensa oficial eletrônica, solução composta por site contendo todas as ferramentas exigidas pela Lei nº 12.527/2011 (LAI) e pela Lei Complementar nº 131/2009, bem como serviço de locação de software de controle e gestão para gerenciamento de divulgação centralizada e obrigatória dos atos exigidos pela Lei nº 14.133/2021, com integração automática ao Portal Nacional de Contratações Públicas (PNCP).",
-      "informacaoComplementar": null,
-      "srp": false,
-      "dataAberturaProposta": "2026-12-21T21:00:00",
-      "dataEncerramentoProposta": "2026-12-24T23:59:00",
-      "dataPublicacaoPncp": "2026-12-21T21:47:13",
-      "dataInclusao": "2026-12-21T21:47:13",
-      "dataAtualizacao": "2026-12-21T23:05:31",
-      "dataAtualizacaoGlobal": "2026-12-21T23:05:37",
-      "linkSistemaOrigem": null,
-      "linkProcessoEletronico": null,
-      "usuarioNome": "IBDM Modernização Assessoria e Consultoria",
-      "valorTotalEstimado": 21920.04,
-      "valorTotalHomologado": null,
-      "emendaParlamentar": null
-    },
     {
       "amparoLegal": {
         "codigo": 19,
