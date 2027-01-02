@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2027-01-01T21:35:11.344Z",
+  "atualizadoEm": "2027-01-02T04:54:45.949Z",
   "status": "ok",
-  "mensagem": "Coleta concluída: 0 novas, 886 mantidas (886 no total), 0 removidas por prazo encerrado e 1017 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
+  "mensagem": "Coleta concluída: 0 novas, 886 mantidas (886 no total), 0 removidas por prazo encerrado e 983 ignoradas pelo filtro de TI. 0 pendência(s) expirada(s) foram removidas da fila.",
   "parametros": {
     "endpoint": "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
     "criterio": "Contratações publicadas nos últimos 3 dias, com prazo de proposta ainda aberto e modalidade entre os códigos 4, 6 e 8.",
-    "dataInicial": "20261229",
-    "dataFinal": "20270101",
+    "dataInicial": "20261230",
+    "dataFinal": "20270102",
     "tamanhoPagina": 50,
     "modalidades": [
       4,
@@ -14,9 +14,9 @@
       8
     ],
     "paginasPorModalidade": {
-      "4": 6,
-      "6": 35,
-      "8": 58
+      "4": 3,
+      "6": 19,
+      "8": 34
     },
     "tentativasPorChamada": 3,
     "timeoutSegundos": 30,
@@ -30,7 +30,7 @@
       "novas": 0,
       "mantidas": 886,
       "removidasPorPrazoEncerrado": 0,
-      "ignoradasPeloFiltro": 1017,
+      "ignoradasPeloFiltro": 983,
       "totalFinal": 886,
       "paginasPendentesRetentativa": 0,
       "paginasPendentesExpiradas": 0
